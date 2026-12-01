@@ -1,0 +1,913 @@
+taxon	source	record_id	length
+Homo sapiens	ncbi	ncbi|PZ630908.1|Homo_sapiens	16568
+Homo sapiens	ncbi	ncbi|PZ630907.1|Homo_sapiens	16561
+Homo sapiens	ncbi	ncbi|PZ630906.1|Homo_sapiens	16568
+Homo sapiens	ncbi	ncbi|pdb|9VXM|A|Homo_sapiens	1561
+Homo sapiens	ncbi	ncbi|pdb|9RU6|A|Homo_sapiens	1558
+Homo sapiens	ncbi	ncbi|PZ534560.1|Homo_sapiens	16571
+Homo sapiens	ncbi	ncbi|PZ547866.1|Homo_sapiens	16570
+Homo sapiens	ncbi	ncbi|PZ543655.1|Homo_sapiens	16569
+Homo sapiens	ncbi	ncbi|PZ543490.1|Homo_sapiens	16570
+Homo sapiens	ncbi	ncbi|PZ424619.1|Homo_sapiens	16570
+Homo sapiens	ncbi	ncbi|PZ535462.1|Homo_sapiens	16570
+Homo sapiens	ncbi	ncbi|PZ535464.1|Homo_sapiens	16570
+Homo sapiens	ncbi	ncbi|PZ532770.1|Homo_sapiens	16572
+Homo sapiens	ncbi	ncbi|PZ526798.1|Homo_sapiens	16569
+Homo sapiens	ncbi	ncbi|PZ444038.1|Homo_sapiens	16569
+Homo sapiens	ncbi	ncbi|PZ407898.1|Homo_sapiens	16570
+Homo sapiens	ncbi	ncbi|PZ512732.1|Homo_sapiens	16570
+Homo sapiens	ncbi	ncbi|PZ512918.1|Homo_sapiens	16571
+Homo sapiens	ncbi	ncbi|OQ981915.1|Homo_sapiens	16571
+Homo sapiens	ncbi	ncbi|PZ459967.1|Homo_sapiens	16570
+Homo sapiens	ddbj	ddbj|LC659323.1|Homo_sapiens	16571
+Homo sapiens	ddbj	ddbj|LC657585.1|Homo_sapiens	16568
+Homo sapiens	ddbj	ddbj|LC655995.1|Homo_sapiens	16568
+Homo sapiens	ddbj	ddbj|LC205692.1|Homo_sapiens	16566
+Homo sapiens	ddbj	ddbj|LC205691.1|Homo_sapiens	16566
+Homo sapiens	ddbj	ddbj|LC203593.1|Homo_sapiens	16566
+Homo sapiens	ddbj	ddbj|LC203592.1|Homo_sapiens	16568
+Homo sapiens	ddbj	ddbj|LC203591.1|Homo_sapiens	16568
+Homo sapiens	ddbj	ddbj|LC203590.1|Homo_sapiens	16569
+Homo sapiens	ddbj	ddbj|LC203477.1|Homo_sapiens	16569
+Gazella bennettii	ncbi	ncbi|NC_020703.1|Gazella_bennettii	16435
+Gazella bennettii	ncbi	ncbi|JN632635.1|Gazella_bennettii	16435
+Gazella bennettii	ncbi	ncbi|EU223371.1|Gazella_bennettii	431
+Gazella bennettii	ncbi	ncbi|DQ989297.1|Gazella_bennettii	535
+Gazella bennettii	ncbi	ncbi|EU434730.1|Gazella_bennettii	527
+Gazella bennettii	ncbi	ncbi|EF219406.1|Gazella_bennettii	529
+Antilope cervicapra	ncbi	ncbi|PZ546903.1|Antilope_cervicapra	555
+Antilope cervicapra	ncbi	ncbi|NC_012098.1|Antilope_cervicapra	16431
+Antilope cervicapra	ncbi	ncbi|MN647072.1|Antilope_cervicapra	549
+Antilope cervicapra	ncbi	ncbi|MK934779.1|Antilope_cervicapra	423
+Antilope cervicapra	ncbi	ncbi|MK934778.1|Antilope_cervicapra	423
+Antilope cervicapra	ncbi	ncbi|MK934777.1|Antilope_cervicapra	423
+Antilope cervicapra	ncbi	ncbi|MK934776.1|Antilope_cervicapra	423
+Antilope cervicapra	ncbi	ncbi|MK934775.1|Antilope_cervicapra	423
+Antilope cervicapra	ncbi	ncbi|MK934774.1|Antilope_cervicapra	423
+Antilope cervicapra	ncbi	ncbi|MK934773.1|Antilope_cervicapra	423
+Antilope cervicapra	ncbi	ncbi|AP003422.1|Antilope_cervicapra	16431
+Antilope cervicapra	ncbi	ncbi|AY286431.1|Antilope_cervicapra	311
+Antilope cervicapra	ncbi	ncbi|AY286430.1|Antilope_cervicapra	313
+Antilope cervicapra	ncbi	ncbi|AY286429.1|Antilope_cervicapra	311
+Antilope cervicapra	ncbi	ncbi|JN632598.1|Antilope_cervicapra	16430
+Antilope cervicapra	ncbi	ncbi|DQ989295.1|Antilope_cervicapra	528
+Antilope cervicapra	ncbi	ncbi|DQ530060.1|Antilope_cervicapra	457
+Antilope cervicapra	ncbi	ncbi|AY286442.1|Antilope_cervicapra	552
+Antilope cervicapra	ncbi	ncbi|AY286428.1|Antilope_cervicapra	554
+Antilope cervicapra	ncbi	ncbi|AY256826.1|Antilope_cervicapra	552
+Antilope cervicapra	ddbj	ddbj|AP003422.1|Antilope_cervicapra	16431
+Boselaphus tragocamelus	ncbi	ncbi|PZ652966.1|Boselaphus_tragocamelus	514
+Boselaphus tragocamelus	ncbi	ncbi|PX112829.1|Boselaphus_tragocamelus	325
+Boselaphus tragocamelus	ncbi	ncbi|NC_020614.1|Boselaphus_tragocamelus	16322
+Boselaphus tragocamelus	ncbi	ncbi|AY286441.1|Boselaphus_tragocamelus	311
+Boselaphus tragocamelus	ncbi	ncbi|AY286440.1|Boselaphus_tragocamelus	311
+Boselaphus tragocamelus	ncbi	ncbi|AY286438.1|Boselaphus_tragocamelus	311
+Boselaphus tragocamelus	ncbi	ncbi|KT238904.1|Boselaphus_tragocamelus	392
+Boselaphus tragocamelus	ncbi	ncbi|KP868791.1|Boselaphus_tragocamelus	530
+Boselaphus tragocamelus	ncbi	ncbi|EF536350.1|Boselaphus_tragocamelus	16322
+Boselaphus tragocamelus	ncbi	ncbi|AY286439.1|Boselaphus_tragocamelus	567
+Boselaphus tragocamelus	ncbi	ncbi|AY286437.1|Boselaphus_tragocamelus	567
+Boselaphus tragocamelus	ncbi	ncbi|AY256828.1|Boselaphus_tragocamelus	567
+Boselaphus tragocamelus	ncbi	ncbi|U87013.1|Boselaphus_tragocamelus	343
+Boselaphus tragocamelus	ncbi	ncbi|M86494.1|Boselaphus_tragocamelus	2685
+Vulpes vulpes	ncbi	ncbi|PZ359116.1|Vulpes_vulpes	306
+Vulpes vulpes	ncbi	ncbi|PZ359112.1|Vulpes_vulpes	315
+Vulpes vulpes	ncbi	ncbi|PZ359094.1|Vulpes_vulpes	308
+Vulpes vulpes	ncbi	ncbi|PZ359093.1|Vulpes_vulpes	309
+Vulpes vulpes	ncbi	ncbi|PZ359092.1|Vulpes_vulpes	309
+Vulpes vulpes	ncbi	ncbi|PZ359091.1|Vulpes_vulpes	304
+Vulpes vulpes	ncbi	ncbi|PZ359089.1|Vulpes_vulpes	312
+Vulpes vulpes	ncbi	ncbi|PZ359087.1|Vulpes_vulpes	297
+Vulpes vulpes	ncbi	ncbi|PZ359086.1|Vulpes_vulpes	297
+Vulpes vulpes	ncbi	ncbi|PZ359085.1|Vulpes_vulpes	313
+Vulpes vulpes	ncbi	ncbi|PZ359084.1|Vulpes_vulpes	301
+Vulpes vulpes	ncbi	ncbi|PZ359083.1|Vulpes_vulpes	308
+Vulpes vulpes	ncbi	ncbi|PZ359082.1|Vulpes_vulpes	297
+Vulpes vulpes	ncbi	ncbi|PZ359081.1|Vulpes_vulpes	316
+Vulpes vulpes	ncbi	ncbi|PZ359080.1|Vulpes_vulpes	300
+Vulpes vulpes	ncbi	ncbi|PZ359079.1|Vulpes_vulpes	309
+Vulpes vulpes	ncbi	ncbi|PZ359078.1|Vulpes_vulpes	296
+Vulpes vulpes	ncbi	ncbi|PZ359077.1|Vulpes_vulpes	296
+Vulpes vulpes	ncbi	ncbi|PZ359075.1|Vulpes_vulpes	291
+Vulpes vulpes	ncbi	ncbi|PZ359074.1|Vulpes_vulpes	310
+Vulpes vulpes	ddbj	ddbj|LC500149.1|Vulpes_vulpes	466
+Felis silvestris	ncbi	ncbi|PZ499060.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499059.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499058.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499057.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499056.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499055.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499054.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499053.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499052.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499051.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499048.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499047.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499046.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499043.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499042.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499041.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499040.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499039.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|PZ499038.1|Felis_silvestris	17009
+Felis silvestris	ncbi	ncbi|OR184105.1|Felis_silvestris	511
+Herpestes javanicus	ncbi	ncbi|MW257214.1|Herpestes_javanicus	16760
+Herpestes javanicus	ncbi	ncbi|KY117548.1|Herpestes_javanicus	16343
+Herpestes javanicus	ncbi	ncbi|AY873843.1|Herpestes_javanicus	16763
+Lepus nigricollis	ncbi	ncbi|PX112838.1|Lepus_nigricollis	348
+Gerbillus nanus	ncbi	ncbi|KF422718.1|Gerbillus_nanus	570
+Gerbillus nanus	ncbi	ncbi|KF422717.1|Gerbillus_nanus	530
+Tatera indica	ncbi	ncbi|OR359289.1|Tatera_indica	538
+Tatera indica	ncbi	ncbi|KY986866.1|Tatera_indica	543
+Tatera indica	ncbi	ncbi|KY673258.1|Tatera_indica	542
+Tatera indica	ncbi	ncbi|AM409239.1|Tatera_indica	455
+Hemiechinus collaris	ncbi	ncbi|PX699834.1|Hemiechinus_collaris	311
+Hemiechinus collaris	ncbi	ncbi|PX699833.1|Hemiechinus_collaris	311
+Hemiechinus collaris	ncbi	ncbi|PX699832.1|Hemiechinus_collaris	311
+Hemiechinus collaris	ncbi	ncbi|PX699831.1|Hemiechinus_collaris	311
+Hemiechinus collaris	ncbi	ncbi|PX699830.1|Hemiechinus_collaris	311
+Hemiechinus collaris	ncbi	ncbi|PX699829.1|Hemiechinus_collaris	311
+Hemiechinus collaris	ncbi	ncbi|PX699828.1|Hemiechinus_collaris	311
+Hemiechinus collaris	ncbi	ncbi|PX699827.1|Hemiechinus_collaris	311
+Paraechinus micropus	ncbi	ncbi|OP654708.1|Paraechinus_micropus	15433
+Funambulus pennantii	ncbi	ncbi|KY410996.1|Funambulus_pennantii	16229
+Funambulus pennantii	ncbi	ncbi|KY410995.1|Funambulus_pennantii	16192
+Funambulus pennantii	ncbi	ncbi|FJ861270.1|Funambulus_pennantii	552
+Funambulus pennantii	ncbi	ncbi|FJ861269.1|Funambulus_pennantii	552
+Funambulus pennantii	ncbi	ncbi|FJ861268.1|Funambulus_pennantii	502
+Funambulus pennantii	ncbi	ncbi|KM222436.1|Funambulus_pennantii	569
+Funambulus pennantii	ncbi	ncbi|KM222435.1|Funambulus_pennantii	579
+Funambulus pennantii	ncbi	ncbi|KM222434.1|Funambulus_pennantii	579
+Funambulus pennantii	ncbi	ncbi|KC248387.1|Funambulus_pennantii	542
+Funambulus pennantii	ncbi	ncbi|AY227468.1|Funambulus_pennantii	549
+Capra hircus	ncbi	ncbi|PX945278.1|Capra_hircus	514
+Capra hircus	ncbi	ncbi|PZ534010.1|Capra_hircus	16622
+Capra hircus	ncbi	ncbi|PZ453669.1|Capra_hircus	16639
+Capra hircus	ncbi	ncbi|PZ364729.1|Capra_hircus	16639
+Capra hircus	ncbi	ncbi|PZ360447.1|Capra_hircus	16642
+Capra hircus	ncbi	ncbi|PZ360446.1|Capra_hircus	16639
+Capra hircus	ncbi	ncbi|PZ351245.1|Capra_hircus	16643
+Capra hircus	ncbi	ncbi|PZ351244.1|Capra_hircus	16641
+Capra hircus	ncbi	ncbi|PZ337254.1|Capra_hircus	16643
+Capra hircus	ncbi	ncbi|PZ059907.1|Capra_hircus	16641
+Capra hircus	ncbi	ncbi|PZ055088.1|Capra_hircus	16639
+Capra hircus	ncbi	ncbi|PX574372.1|Capra_hircus	16639
+Capra hircus	ncbi	ncbi|PX134255.1|Capra_hircus	16639
+Capra hircus	ncbi	ncbi|PV577985.1|Capra_hircus	16639
+Capra hircus	ncbi	ncbi|PV298186.1|Capra_hircus	16643
+Capra hircus	ncbi	ncbi|PV274468.1|Capra_hircus	16643
+Capra hircus	ncbi	ncbi|PV138214.1|Capra_hircus	16640
+Capra hircus	ncbi	ncbi|PV138213.1|Capra_hircus	16641
+Ovis aries	ncbi	ncbi|PZ577444.1|Ovis_aries	16618
+Ovis aries	ncbi	ncbi|LC880089.1|Ovis_aries	16543
+Ovis aries	ncbi	ncbi|LC903766.1|Ovis_aries	16617
+Ovis aries	ncbi	ncbi|LC903765.1|Ovis_aries	16617
+Ovis aries	ncbi	ncbi|LC903764.1|Ovis_aries	16617
+Ovis aries	ncbi	ncbi|LC903110.1|Ovis_aries	16617
+Ovis aries	ncbi	ncbi|LC903109.1|Ovis_aries	16617
+Ovis aries	ncbi	ncbi|LC902909.1|Ovis_aries	16617
+Ovis aries	ncbi	ncbi|MW260509.1|Ovis_aries	16617
+Ovis aries	ncbi	ncbi|PV283096.1|Ovis_aries	16617
+Ovis aries	ncbi	ncbi|PQ852114.1|Ovis_aries	477
+Ovis aries	ncbi	ncbi|OR459774.1|Ovis_aries	16618
+Ovis aries	ncbi	ncbi|OR459773.1|Ovis_aries	16618
+Ovis aries	ncbi	ncbi|OR459772.1|Ovis_aries	16617
+Ovis aries	ncbi	ncbi|OR459771.1|Ovis_aries	16618
+Ovis aries	ncbi	ncbi|OR459770.1|Ovis_aries	16618
+Ovis aries	ncbi	ncbi|OR459769.1|Ovis_aries	16624
+Ovis aries	ncbi	ncbi|OR459768.1|Ovis_aries	16618
+Ovis aries	ncbi	ncbi|OR459767.1|Ovis_aries	16618
+Ovis aries	ncbi	ncbi|OR459766.1|Ovis_aries	16616
+Ovis aries	ddbj	ddbj|LC880089.1|Ovis_aries	16543
+Ovis aries	ddbj	ddbj|LC903766.1|Ovis_aries	16617
+Ovis aries	ddbj	ddbj|LC903765.1|Ovis_aries	16617
+Ovis aries	ddbj	ddbj|LC903764.1|Ovis_aries	16617
+Ovis aries	ddbj	ddbj|LC903110.1|Ovis_aries	16617
+Ovis aries	ddbj	ddbj|LC903109.1|Ovis_aries	16617
+Ovis aries	ddbj	ddbj|LC902909.1|Ovis_aries	16617
+Ovis aries	ddbj	ddbj|LC649169.1|Ovis_aries	16619
+Ovis aries	ddbj	ddbj|LC649168.1|Ovis_aries	16619
+Ovis aries	ddbj	ddbj|LC649167.1|Ovis_aries	16619
+Bos taurus	ncbi	ncbi|PV800262.1|Bos_taurus	333
+Bos taurus	ncbi	ncbi|PV800254.1|Bos_taurus	310
+Bos taurus	ncbi	ncbi|PV800252.1|Bos_taurus	338
+Bos taurus	ncbi	ncbi|PV800251.1|Bos_taurus	338
+Bos taurus	ncbi	ncbi|LC880087.1|Bos_taurus	16340
+Bos taurus	ncbi	ncbi|OQ513048.1|Bos_taurus	16339
+Bos taurus	ncbi	ncbi|OQ513047.1|Bos_taurus	16340
+Bos taurus	ncbi	ncbi|OQ513046.1|Bos_taurus	16339
+Bos taurus	ncbi	ncbi|OQ513045.1|Bos_taurus	16339
+Bos taurus	ncbi	ncbi|OQ513044.1|Bos_taurus	16341
+Bos taurus	ncbi	ncbi|OQ513043.1|Bos_taurus	16339
+Bos taurus	ncbi	ncbi|OQ513042.1|Bos_taurus	16339
+Bos taurus	ncbi	ncbi|OQ513041.1|Bos_taurus	16340
+Bos taurus	ncbi	ncbi|OQ513040.1|Bos_taurus	16340
+Bos taurus	ncbi	ncbi|OQ513039.1|Bos_taurus	16340
+Bos taurus	ncbi	ncbi|OQ513038.1|Bos_taurus	16339
+Bos taurus	ncbi	ncbi|OQ513037.1|Bos_taurus	16339
+Bos taurus	ncbi	ncbi|OQ513036.1|Bos_taurus	16338
+Bos taurus	ncbi	ncbi|OQ513035.1|Bos_taurus	16338
+Bos taurus	ncbi	ncbi|OQ513034.1|Bos_taurus	16339
+Bos taurus	ddbj	ddbj|LC880087.1|Bos_taurus	16340
+Bos taurus	ddbj	ddbj|LC481510.1|Bos_taurus	522
+Bos taurus	ddbj	ddbj|LC481509.1|Bos_taurus	522
+Bos taurus	ddbj	ddbj|LC481508.1|Bos_taurus	522
+Bos taurus	ddbj	ddbj|LC481507.1|Bos_taurus	522
+Bos taurus	ddbj	ddbj|LC481506.1|Bos_taurus	522
+Bos taurus	ddbj	ddbj|LC481505.1|Bos_taurus	522
+Bos taurus	ddbj	ddbj|LC481504.1|Bos_taurus	522
+Bos taurus	ddbj	ddbj|LC481503.1|Bos_taurus	522
+Bos taurus	ddbj	ddbj|LC481502.1|Bos_taurus	522
+Bubalus bubalis	ncbi	ncbi|PX112830.1|Bubalus_bubalis	351
+Bubalus bubalis	ncbi	ncbi|OR766457.1|Bubalus_bubalis	16358
+Bubalus bubalis	ncbi	ncbi|OR766456.1|Bubalus_bubalis	16357
+Bubalus bubalis	ncbi	ncbi|OR766455.1|Bubalus_bubalis	16357
+Bubalus bubalis	ncbi	ncbi|OR766454.1|Bubalus_bubalis	16352
+Bubalus bubalis	ncbi	ncbi|OR766453.1|Bubalus_bubalis	16358
+Bubalus bubalis	ncbi	ncbi|OR766452.1|Bubalus_bubalis	16358
+Bubalus bubalis	ncbi	ncbi|OR766451.1|Bubalus_bubalis	16358
+Bubalus bubalis	ncbi	ncbi|OR766450.1|Bubalus_bubalis	16358
+Bubalus bubalis	ncbi	ncbi|OR766449.1|Bubalus_bubalis	16358
+Bubalus bubalis	ncbi	ncbi|OR766448.1|Bubalus_bubalis	16358
+Bubalus bubalis	ncbi	ncbi|OR766447.1|Bubalus_bubalis	16358
+Bubalus bubalis	ncbi	ncbi|OR766446.1|Bubalus_bubalis	16358
+Bubalus bubalis	ncbi	ncbi|OR766445.1|Bubalus_bubalis	16358
+Bubalus bubalis	ncbi	ncbi|OR766444.1|Bubalus_bubalis	16358
+Bubalus bubalis	ncbi	ncbi|OR766443.1|Bubalus_bubalis	16358
+Bubalus bubalis	ncbi	ncbi|OR766442.1|Bubalus_bubalis	16358
+Bubalus bubalis	ncbi	ncbi|OR766441.1|Bubalus_bubalis	16358
+Bubalus bubalis	ncbi	ncbi|OR766440.1|Bubalus_bubalis	16358
+Bubalus bubalis	ncbi	ncbi|OR766439.1|Bubalus_bubalis	16357
+Bubalus bubalis	ddbj	ddbj|LC742379.1|Bubalus_bubalis	16357
+Bubalus bubalis	ddbj	ddbj|LC481490.1|Bubalus_bubalis	524
+Bubalus bubalis	ddbj	ddbj|LC481489.1|Bubalus_bubalis	524
+Bubalus bubalis	ddbj	ddbj|LC481488.1|Bubalus_bubalis	524
+Bubalus bubalis	ddbj	ddbj|LC481487.1|Bubalus_bubalis	524
+Bubalus bubalis	ddbj	ddbj|LC481486.1|Bubalus_bubalis	524
+Bubalus bubalis	ddbj	ddbj|LC481485.1|Bubalus_bubalis	524
+Bubalus bubalis	ddbj	ddbj|LC481484.1|Bubalus_bubalis	524
+Bubalus bubalis	ddbj	ddbj|LC481483.1|Bubalus_bubalis	524
+Bubalus bubalis	ddbj	ddbj|LC481482.1|Bubalus_bubalis	524
+Camelus dromedarius	ncbi	ncbi|PX112833.1|Camelus_dromedarius	365
+Camelus dromedarius	ncbi	ncbi|PQ622933.1|Camelus_dromedarius	463
+Camelus dromedarius	ncbi	ncbi|ON842293.1|Camelus_dromedarius	16636
+Camelus dromedarius	ncbi	ncbi|ON496992.1|Camelus_dromedarius	16633
+Camelus dromedarius	ncbi	ncbi|ON256560.1|Camelus_dromedarius	16655
+Camelus dromedarius	ncbi	ncbi|ON402470.1|Camelus_dromedarius	16687
+Camelus dromedarius	ncbi	ncbi|ON402469.1|Camelus_dromedarius	16738
+Camelus dromedarius	ncbi	ncbi|ON402468.1|Camelus_dromedarius	16638
+Camelus dromedarius	ncbi	ncbi|ON402467.1|Camelus_dromedarius	16689
+Camelus dromedarius	ncbi	ncbi|ON764856.1|Camelus_dromedarius	16702
+Camelus dromedarius	ncbi	ncbi|ON528106.1|Camelus_dromedarius	16585
+Camelus dromedarius	ncbi	ncbi|PP556334.1|Camelus_dromedarius	16639
+Camelus dromedarius	ncbi	ncbi|OP378546.1|Camelus_dromedarius	16643
+Camelus dromedarius	ncbi	ncbi|OP378545.1|Camelus_dromedarius	16643
+Camelus dromedarius	ncbi	ncbi|OP378544.1|Camelus_dromedarius	16643
+Camelus dromedarius	ncbi	ncbi|OP378543.1|Camelus_dromedarius	16643
+Camelus dromedarius	ncbi	ncbi|OP378542.1|Camelus_dromedarius	16643
+Camelus dromedarius	ncbi	ncbi|OP378541.1|Camelus_dromedarius	16643
+Camelus dromedarius	ncbi	ncbi|OP378540.1|Camelus_dromedarius	16643
+Camelus dromedarius	ncbi	ncbi|OP378539.1|Camelus_dromedarius	16643
+Equus asinus	ncbi	ncbi|PQ622916.1|Equus_asinus	478
+Equus asinus	ncbi	ncbi|PP049800.1|Equus_asinus	16696
+Equus asinus	ncbi	ncbi|PP049799.1|Equus_asinus	16536
+Equus asinus	ncbi	ncbi|PP049798.1|Equus_asinus	16631
+Equus asinus	ncbi	ncbi|PP049797.1|Equus_asinus	16607
+Equus asinus	ncbi	ncbi|PP049796.1|Equus_asinus	16623
+Equus asinus	ncbi	ncbi|PP049795.1|Equus_asinus	16672
+Equus asinus	ncbi	ncbi|OR263614.1|Equus_asinus	16706
+Equus asinus	ncbi	ncbi|OR263613.1|Equus_asinus	16552
+Equus asinus	ncbi	ncbi|OR263612.1|Equus_asinus	16656
+Equus asinus	ncbi	ncbi|OR263611.1|Equus_asinus	16661
+Equus asinus	ncbi	ncbi|OR263610.1|Equus_asinus	16653
+Equus asinus	ncbi	ncbi|OR263609.1|Equus_asinus	16640
+Equus asinus	ncbi	ncbi|OR263608.1|Equus_asinus	16648
+Equus asinus	ncbi	ncbi|OR263607.1|Equus_asinus	16632
+Equus asinus	ncbi	ncbi|OR263606.1|Equus_asinus	16648
+Equus asinus	ncbi	ncbi|OR263605.1|Equus_asinus	16648
+Equus asinus	ncbi	ncbi|OQ868402.1|Equus_asinus	16665
+Equus asinus	ncbi	ncbi|OQ868401.1|Equus_asinus	16663
+Equus asinus	ncbi	ncbi|OQ868400.1|Equus_asinus	16663
+Equus asinus	ddbj	ddbj|AP012271.1|Equus_asinus	16500
+Canis lupus familiaris	ncbi	ncbi|PZ725880.1|Canis_lupus_familiaris	16729
+Canis lupus familiaris	ncbi	ncbi|PZ725879.1|Canis_lupus_familiaris	16730
+Canis lupus familiaris	ncbi	ncbi|PZ725878.1|Canis_lupus_familiaris	16727
+Canis lupus familiaris	ncbi	ncbi|PZ725877.1|Canis_lupus_familiaris	16727
+Canis lupus familiaris	ncbi	ncbi|PX945276.1|Canis_lupus_familiaris	531
+Canis lupus familiaris	ncbi	ncbi|OR184088.1|Canis_lupus_familiaris	525
+Canis lupus familiaris	ncbi	ncbi|OR184087.1|Canis_lupus_familiaris	525
+Canis lupus familiaris	ncbi	ncbi|OR184086.1|Canis_lupus_familiaris	525
+Canis lupus familiaris	ncbi	ncbi|PX243672.1|Canis_lupus_familiaris	16730
+Canis lupus familiaris	ncbi	ncbi|PX417876.1|Canis_lupus_familiaris	247
+Canis lupus familiaris	ncbi	ncbi|PX112834.1|Canis_lupus_familiaris	350
+Canis lupus familiaris	ncbi	ncbi|PQ622923.1|Canis_lupus_familiaris	497
+Canis lupus familiaris	ncbi	ncbi|PQ305508.1|Canis_lupus_familiaris	546
+Canis lupus familiaris	ncbi	ncbi|PQ305507.1|Canis_lupus_familiaris	548
+Canis lupus familiaris	ncbi	ncbi|PQ305506.1|Canis_lupus_familiaris	544
+Canis lupus familiaris	ncbi	ncbi|PQ305505.1|Canis_lupus_familiaris	546
+Canis lupus familiaris	ncbi	ncbi|OR260569.2|Canis_lupus_familiaris	16727
+Canis lupus familiaris	ncbi	ncbi|OR260568.2|Canis_lupus_familiaris	16727
+Canis lupus familiaris	ddbj	ddbj|AB048590.1|Canis_lupus_familiaris	6120
+Canis lupus familiaris	ddbj	ddbj|AB499817.1|Canis_lupus_familiaris	16741
+Canis lupus familiaris	ddbj	ddbj|AB499816.1|Canis_lupus_familiaris	16723
+Canis lupus familiaris	ncbi	ncbi|PZ725880.1|Canis_familiaris	16729
+Canis lupus familiaris	ncbi	ncbi|PZ725879.1|Canis_familiaris	16730
+Canis lupus familiaris	ncbi	ncbi|PZ725878.1|Canis_familiaris	16727
+Canis lupus familiaris	ncbi	ncbi|PZ725877.1|Canis_familiaris	16727
+Canis lupus familiaris	ncbi	ncbi|PX945276.1|Canis_familiaris	531
+Canis lupus familiaris	ncbi	ncbi|OR184088.1|Canis_familiaris	525
+Canis lupus familiaris	ncbi	ncbi|OR184087.1|Canis_familiaris	525
+Canis lupus familiaris	ncbi	ncbi|OR184086.1|Canis_familiaris	525
+Canis lupus familiaris	ncbi	ncbi|PX243672.1|Canis_familiaris	16730
+Canis lupus familiaris	ncbi	ncbi|PX417876.1|Canis_familiaris	247
+Canis lupus familiaris	ncbi	ncbi|PX112834.1|Canis_familiaris	350
+Canis lupus familiaris	ncbi	ncbi|PQ622923.1|Canis_familiaris	497
+Canis lupus familiaris	ncbi	ncbi|PQ305508.1|Canis_familiaris	546
+Canis lupus familiaris	ncbi	ncbi|PQ305507.1|Canis_familiaris	548
+Canis lupus familiaris	ncbi	ncbi|PQ305506.1|Canis_familiaris	544
+Canis lupus familiaris	ncbi	ncbi|PQ305505.1|Canis_familiaris	546
+Canis lupus familiaris	ncbi	ncbi|OR260569.2|Canis_familiaris	16727
+Canis lupus familiaris	ncbi	ncbi|OR260568.2|Canis_familiaris	16727
+Canis lupus familiaris	ddbj	ddbj|AB048590.1|Canis_familiaris	6120
+Canis lupus familiaris	ddbj	ddbj|AB499817.1|Canis_familiaris	16741
+Canis lupus familiaris	ddbj	ddbj|AB499816.1|Canis_familiaris	16723
+Gallus gallus	ncbi	ncbi|PZ672148.1|Gallus_gallus	16784
+Gallus gallus	ncbi	ncbi|PZ672147.1|Gallus_gallus	16784
+Gallus gallus	ncbi	ncbi|PQ664590.1|Gallus_gallus	16784
+Gallus gallus	ncbi	ncbi|PQ664589.1|Gallus_gallus	16785
+Gallus gallus	ncbi	ncbi|PQ664588.1|Gallus_gallus	16784
+Gallus gallus	ncbi	ncbi|PQ412228.1|Gallus_gallus	16785
+Gallus gallus	ncbi	ncbi|LC880097.1|Gallus_gallus	16783
+Gallus gallus	ncbi	ncbi|PX427733.1|Gallus_gallus	16774
+Gallus gallus	ncbi	ncbi|LC804337.1|Gallus_gallus	16784
+Gallus gallus	ncbi	ncbi|LC804336.1|Gallus_gallus	16784
+Gallus gallus	ncbi	ncbi|LC804335.1|Gallus_gallus	16785
+Gallus gallus	ncbi	ncbi|LC804334.1|Gallus_gallus	16785
+Gallus gallus	ncbi	ncbi|LC804333.1|Gallus_gallus	16785
+Gallus gallus	ncbi	ncbi|PV034248.1|Gallus_gallus	558
+Gallus gallus	ncbi	ncbi|JQ627250.1|Gallus_gallus	582
+Gallus gallus	ncbi	ncbi|OR834462.1|Gallus_gallus	16785
+Gallus gallus	ncbi	ncbi|OR834461.1|Gallus_gallus	16785
+Gallus gallus	ncbi	ncbi|OR834460.1|Gallus_gallus	16784
+Gallus gallus	ncbi	ncbi|OR643716.1|Gallus_gallus	16785
+Gallus gallus	ncbi	ncbi|PP422410.1|Gallus_gallus	565
+Gallus gallus	ddbj	ddbj|LC880097.1|Gallus_gallus	16783
+Gallus gallus	ddbj	ddbj|LC804337.1|Gallus_gallus	16784
+Gallus gallus	ddbj	ddbj|LC804336.1|Gallus_gallus	16784
+Gallus gallus	ddbj	ddbj|LC804335.1|Gallus_gallus	16785
+Gallus gallus	ddbj	ddbj|LC804334.1|Gallus_gallus	16785
+Gallus gallus	ddbj	ddbj|LC804333.1|Gallus_gallus	16785
+Gallus gallus	ddbj	ddbj|LC627431.1|Gallus_gallus	16769
+Gallus gallus	ddbj	ddbj|LC627430.1|Gallus_gallus	16767
+Gallus gallus	ddbj	ddbj|LC627429.1|Gallus_gallus	16771
+Gallus gallus	ddbj	ddbj|LC082227.1|Gallus_gallus	16787
+Saara hardwickii	ncbi	ncbi|MW052563.1|Saara_hardwickii	499
+Saara hardwickii	ncbi	ncbi|KY393431.1|Saara_hardwickii	364
+Saara hardwickii	ncbi	ncbi|KY393430.1|Saara_hardwickii	364
+Saara hardwickii	ncbi	ncbi|KY393429.1|Saara_hardwickii	364
+Saara hardwickii	ncbi	ncbi|KY393428.1|Saara_hardwickii	364
+Saara hardwickii	ncbi	ncbi|KY393427.1|Saara_hardwickii	365
+Saara hardwickii	ncbi	ncbi|KY393426.1|Saara_hardwickii	364
+Saara hardwickii	ncbi	ncbi|MF980197.1|Saara_hardwickii	514
+Saara hardwickii	ncbi	ncbi|HM921164.1|Saara_hardwickii	215
+Saara hardwickii	ncbi	ncbi|FJ639591.1|Saara_hardwickii	527
+Saara hardwickii	ncbi	ncbi|FJ639590.1|Saara_hardwickii	527
+Saara hardwickii	ncbi	ncbi|FJ639589.1|Saara_hardwickii	527
+Saara hardwickii	ncbi	ncbi|FJ639588.1|Saara_hardwickii	527
+Saara hardwickii	ncbi	ncbi|FJ639587.1|Saara_hardwickii	527
+Saara hardwickii	ncbi	ncbi|AB474756.1|Saara_hardwickii	511
+Saara hardwickii	ddbj	ddbj|AB474756.1|Saara_hardwickii	511
+Saara hardwickii	ncbi	ncbi|MW052563.1|Uromastyx_hardwickii	499
+Saara hardwickii	ncbi	ncbi|KY393431.1|Uromastyx_hardwickii	364
+Saara hardwickii	ncbi	ncbi|KY393430.1|Uromastyx_hardwickii	364
+Saara hardwickii	ncbi	ncbi|KY393429.1|Uromastyx_hardwickii	364
+Saara hardwickii	ncbi	ncbi|KY393428.1|Uromastyx_hardwickii	364
+Saara hardwickii	ncbi	ncbi|KY393427.1|Uromastyx_hardwickii	365
+Saara hardwickii	ncbi	ncbi|KY393426.1|Uromastyx_hardwickii	364
+Saara hardwickii	ncbi	ncbi|MF980197.1|Uromastyx_hardwickii	514
+Saara hardwickii	ncbi	ncbi|HM921164.1|Uromastyx_hardwickii	215
+Saara hardwickii	ncbi	ncbi|FJ639591.1|Uromastyx_hardwickii	527
+Saara hardwickii	ncbi	ncbi|FJ639590.1|Uromastyx_hardwickii	527
+Saara hardwickii	ncbi	ncbi|FJ639589.1|Uromastyx_hardwickii	527
+Saara hardwickii	ncbi	ncbi|FJ639588.1|Uromastyx_hardwickii	527
+Saara hardwickii	ncbi	ncbi|FJ639587.1|Uromastyx_hardwickii	527
+Saara hardwickii	ncbi	ncbi|AB474756.1|Uromastyx_hardwickii	511
+Saara hardwickii	ddbj	ddbj|AB474756.1|Uromastyx_hardwickii	511
+Varanus bengalensis	ncbi	ncbi|OP522008.1|Varanus_bengalensis	446
+Varanus bengalensis	ncbi	ncbi|ON892045.1|Varanus_bengalensis	353
+Varanus bengalensis	ncbi	ncbi|ON705723.1|Varanus_bengalensis	1493
+Varanus bengalensis	ncbi	ncbi|MZ914590.1|Varanus_bengalensis	526
+Varanus bengalensis	ncbi	ncbi|KX943621.1|Varanus_bengalensis	570
+Varanus bengalensis	ncbi	ncbi|KX943620.1|Varanus_bengalensis	569
+Varanus bengalensis	ncbi	ncbi|KX943619.1|Varanus_bengalensis	570
+Varanus bengalensis	ncbi	ncbi|KX943618.1|Varanus_bengalensis	569
+Varanus bengalensis	ncbi	ncbi|KX943617.1|Varanus_bengalensis	570
+Varanus bengalensis	ncbi	ncbi|KX943616.1|Varanus_bengalensis	570
+Varanus bengalensis	ncbi	ncbi|KU746379.1|Varanus_bengalensis	422
+Varanus bengalensis	ncbi	ncbi|KU746378.1|Varanus_bengalensis	465
+Varanus bengalensis	ncbi	ncbi|KU746377.1|Varanus_bengalensis	465
+Varanus bengalensis	ncbi	ncbi|KU746376.1|Varanus_bengalensis	465
+Varanus bengalensis	ncbi	ncbi|AF407491.1|Varanus_bengalensis	2567
+Varanus bengalensis	ncbi	ncbi|GQ398146.1|Varanus_bengalensis	570
+Varanus bengalensis	ncbi	ncbi|HM040940.1|Varanus_bengalensis	220
+Varanus bengalensis	ncbi	ncbi|EU621808.1|Varanus_bengalensis	446
+Varanus griseus	ncbi	ncbi|PV264912.1|Varanus_griseus	499
+Varanus griseus	ncbi	ncbi|KU746385.1|Varanus_griseus	467
+Varanus griseus	ncbi	ncbi|KU746384.1|Varanus_griseus	467
+Varanus griseus	ncbi	ncbi|KU746383.1|Varanus_griseus	467
+Varanus griseus	ncbi	ncbi|AF407503.1|Varanus_griseus	2798
+Varanus griseus	ncbi	ncbi|HM040942.1|Varanus_griseus	220
+Acanthodactylus cantoris	ncbi	ncbi|PQ793242.1|Acanthodactylus_cantoris	775
+Acanthodactylus cantoris	ncbi	ncbi|PQ793241.1|Acanthodactylus_cantoris	788
+Acanthodactylus cantoris	ncbi	ncbi|PQ793240.1|Acanthodactylus_cantoris	805
+Acanthodactylus cantoris	ncbi	ncbi|PQ793239.1|Acanthodactylus_cantoris	805
+Acanthodactylus cantoris	ncbi	ncbi|PQ793238.1|Acanthodactylus_cantoris	805
+Acanthodactylus cantoris	ncbi	ncbi|PQ793229.1|Acanthodactylus_cantoris	806
+Acanthodactylus cantoris	ncbi	ncbi|PQ793228.1|Acanthodactylus_cantoris	806
+Acanthodactylus cantoris	ncbi	ncbi|PQ793227.1|Acanthodactylus_cantoris	806
+Acanthodactylus cantoris	ncbi	ncbi|PQ793226.1|Acanthodactylus_cantoris	805
+Acanthodactylus cantoris	ncbi	ncbi|PQ793225.1|Acanthodactylus_cantoris	807
+Acanthodactylus cantoris	ncbi	ncbi|PQ793224.1|Acanthodactylus_cantoris	806
+Acanthodactylus cantoris	ncbi	ncbi|PQ793223.1|Acanthodactylus_cantoris	806
+Acanthodactylus cantoris	ncbi	ncbi|PQ793222.1|Acanthodactylus_cantoris	806
+Acanthodactylus cantoris	ncbi	ncbi|PQ793221.1|Acanthodactylus_cantoris	806
+Acanthodactylus cantoris	ncbi	ncbi|PQ793220.1|Acanthodactylus_cantoris	806
+Acanthodactylus cantoris	ncbi	ncbi|PQ793219.1|Acanthodactylus_cantoris	806
+Acanthodactylus cantoris	ncbi	ncbi|PQ793218.1|Acanthodactylus_cantoris	806
+Acanthodactylus cantoris	ncbi	ncbi|PQ793217.1|Acanthodactylus_cantoris	806
+Acanthodactylus cantoris	ncbi	ncbi|PQ793216.1|Acanthodactylus_cantoris	806
+Acanthodactylus cantoris	ncbi	ncbi|PQ793215.1|Acanthodactylus_cantoris	806
+Crossobamon orientalis	ncbi	ncbi|AB738947.1|Crossobamon_orientalis	16391
+Crossobamon orientalis	ncbi	ncbi|HM040944.1|Crossobamon_orientalis	226
+Crossobamon orientalis	ddbj	ddbj|AB738947.1|Crossobamon_orientalis	16391
+Cyrtopodion scabrum	ncbi	ncbi|PZ554197.1|Cyrtopodion_scabrum	526
+Cyrtopodion scabrum	ncbi	ncbi|NC_035151.1|Cyrtopodion_scabrum	16994
+Cyrtopodion scabrum	ncbi	ncbi|AB661665.1|Cyrtopodion_scabrum	16994
+Cyrtopodion scabrum	ncbi	ncbi|MG700165.1|Cyrtopodion_scabrum	513
+Cyrtopodion scabrum	ncbi	ncbi|MG700164.1|Cyrtopodion_scabrum	563
+Cyrtopodion scabrum	ncbi	ncbi|MG700163.1|Cyrtopodion_scabrum	436
+Cyrtopodion scabrum	ncbi	ncbi|MG700162.1|Cyrtopodion_scabrum	563
+Cyrtopodion scabrum	ncbi	ncbi|MG700161.1|Cyrtopodion_scabrum	563
+Cyrtopodion scabrum	ncbi	ncbi|MG700160.1|Cyrtopodion_scabrum	563
+Cyrtopodion scabrum	ncbi	ncbi|MG700159.1|Cyrtopodion_scabrum	563
+Cyrtopodion scabrum	ncbi	ncbi|MG700158.1|Cyrtopodion_scabrum	535
+Cyrtopodion scabrum	ncbi	ncbi|MG700157.1|Cyrtopodion_scabrum	563
+Cyrtopodion scabrum	ncbi	ncbi|MG700156.1|Cyrtopodion_scabrum	563
+Cyrtopodion scabrum	ncbi	ncbi|HM921172.1|Cyrtopodion_scabrum	222
+Cyrtopodion scabrum	ncbi	ncbi|HM040943.1|Cyrtopodion_scabrum	225
+Cyrtopodion scabrum	ddbj	ddbj|AB661665.1|Cyrtopodion_scabrum	16994
+Hemidactylus flaviviridis	ncbi	ncbi|PZ315832.1|Hemidactylus_flaviviridis	511
+Hemidactylus flaviviridis	ncbi	ncbi|PZ043854.1|Hemidactylus_flaviviridis	504
+Hemidactylus flaviviridis	ncbi	ncbi|MG700188.1|Hemidactylus_flaviviridis	478
+Hemidactylus flaviviridis	ncbi	ncbi|MG700187.1|Hemidactylus_flaviviridis	527
+Hemidactylus flaviviridis	ncbi	ncbi|MG700186.1|Hemidactylus_flaviviridis	499
+Hemidactylus flaviviridis	ncbi	ncbi|MG700185.1|Hemidactylus_flaviviridis	527
+Hemidactylus flaviviridis	ncbi	ncbi|MG700184.1|Hemidactylus_flaviviridis	527
+Hemidactylus flaviviridis	ncbi	ncbi|MG700183.1|Hemidactylus_flaviviridis	455
+Hemidactylus flaviviridis	ncbi	ncbi|MG700182.1|Hemidactylus_flaviviridis	527
+Hemidactylus flaviviridis	ncbi	ncbi|MG700181.1|Hemidactylus_flaviviridis	527
+Hemidactylus flaviviridis	ncbi	ncbi|MG700180.1|Hemidactylus_flaviviridis	527
+Hemidactylus flaviviridis	ncbi	ncbi|MG700179.1|Hemidactylus_flaviviridis	527
+Hemidactylus flaviviridis	ncbi	ncbi|MG700178.1|Hemidactylus_flaviviridis	527
+Hemidactylus flaviviridis	ncbi	ncbi|HM040937.1|Hemidactylus_flaviviridis	216
+Hemidactylus flaviviridis	ncbi	ncbi|AY496699.1|Hemidactylus_flaviviridis	517
+Calotes versicolor	ncbi	ncbi|PQ495940.1|Calotes_versicolor	520
+Calotes versicolor	ncbi	ncbi|PQ495939.1|Calotes_versicolor	528
+Calotes versicolor	ncbi	ncbi|PQ493731.1|Calotes_versicolor	526
+Calotes versicolor	ncbi	ncbi|PQ493730.1|Calotes_versicolor	536
+Calotes versicolor	ncbi	ncbi|PQ489607.1|Calotes_versicolor	490
+Calotes versicolor	ncbi	ncbi|PQ489506.1|Calotes_versicolor	543
+Calotes versicolor	ncbi	ncbi|PQ489505.1|Calotes_versicolor	538
+Calotes versicolor	ncbi	ncbi|PQ489489.1|Calotes_versicolor	502
+Calotes versicolor	ncbi	ncbi|PQ489473.1|Calotes_versicolor	461
+Calotes versicolor	ncbi	ncbi|PQ489469.1|Calotes_versicolor	463
+Calotes versicolor	ncbi	ncbi|PQ489433.1|Calotes_versicolor	457
+Calotes versicolor	ncbi	ncbi|PP003926.1|Calotes_versicolor	16925
+Calotes versicolor	ncbi	ncbi|OR875338.1|Calotes_versicolor	431
+Calotes versicolor	ncbi	ncbi|OR875337.1|Calotes_versicolor	431
+Calotes versicolor	ncbi	ncbi|OR875336.1|Calotes_versicolor	431
+Calotes versicolor	ncbi	ncbi|OR875335.1|Calotes_versicolor	431
+Calotes versicolor	ncbi	ncbi|OR875334.1|Calotes_versicolor	431
+Calotes versicolor	ncbi	ncbi|OR875333.1|Calotes_versicolor	431
+Calotes versicolor	ddbj	ddbj|AB183287.1|Calotes_versicolor	16670
+Echis carinatus	ncbi	ncbi|PQ579989.1|Echis_carinatus	481
+Echis carinatus	ncbi	ncbi|OP737814.1|Echis_carinatus	521
+Echis carinatus	ncbi	ncbi|OP737813.1|Echis_carinatus	521
+Echis carinatus	ncbi	ncbi|OP737812.1|Echis_carinatus	521
+Echis carinatus	ncbi	ncbi|OP737811.1|Echis_carinatus	521
+Echis carinatus	ncbi	ncbi|OP737810.1|Echis_carinatus	521
+Echis carinatus	ncbi	ncbi|OP737809.1|Echis_carinatus	521
+Echis carinatus	ncbi	ncbi|OP737808.1|Echis_carinatus	521
+Echis carinatus	ncbi	ncbi|OP737807.1|Echis_carinatus	521
+Echis carinatus	ncbi	ncbi|OP737806.1|Echis_carinatus	521
+Echis carinatus	ncbi	ncbi|OP737805.1|Echis_carinatus	521
+Echis carinatus	ncbi	ncbi|OP737804.1|Echis_carinatus	521
+Echis carinatus	ncbi	ncbi|OP737803.1|Echis_carinatus	521
+Echis carinatus	ncbi	ncbi|NC_060591.1|Echis_carinatus	16365
+Echis carinatus	ncbi	ncbi|MW242821.1|Echis_carinatus	16365
+Echis carinatus	ncbi	ncbi|MG995801.1|Echis_carinatus	534
+Echis carinatus	ncbi	ncbi|MG995799.1|Echis_carinatus	535
+Echis carinatus	ncbi	ncbi|MG995785.1|Echis_carinatus	544
+Echis carinatus	ncbi	ncbi|MH645988.1|Echis_carinatus	459
+Echis carinatus	ncbi	ncbi|KX228795.1|Echis_carinatus	480
+Lytorhynchus paradoxus	ncbi	ncbi|MW991416.1|Lytorhynchus_paradoxus	509
+Spalerosophis arenarius	ncbi	ncbi|PQ658416.1|Spalerosophis_arenarius	451
+Spalerosophis arenarius	ncbi	ncbi|ON074591.1|Spalerosophis_arenarius	526
+Ardeotis	ncbi	ncbi|NC_052775.1|Ardeotis	17288
+Ardeotis	ncbi	ncbi|OP088114.1|Ardeotis	507
+Ardeotis	ncbi	ncbi|MN356157.1|Ardeotis	17288
+Ardeotis	ncbi	ncbi|DQ674628.1|Ardeotis	1594
+Chlamydotis	ncbi	ncbi|MN356124.1|Chlamydotis	16810
+Chlamydotis	ncbi	ncbi|MK714019.1|Chlamydotis	16821
+Pterocles	ncbi	ncbi|NC_052814.1|Pterocles	18290
+Pterocles	ncbi	ncbi|MN356147.1|Pterocles	18354
+Pterocles	ncbi	ncbi|MN356340.1|Pterocles	18290
+Pterocles	ncbi	ncbi|KX902237.1|Pterocles	15637
+Pterocles	ncbi	ncbi|DQ674597.1|Pterocles	1621
+Pterocles	ncbi	ncbi|DQ385284.1|Pterocles	1605
+Francolinus	ncbi	ncbi|PX112837.1|Francolinus	360
+Francolinus	ncbi	ncbi|PQ963855.1|Francolinus	16706
+Francolinus	ncbi	ncbi|PQ963854.1|Francolinus	16706
+Francolinus	ncbi	ncbi|PQ899249.1|Francolinus	16704
+Francolinus	ncbi	ncbi|PQ899248.1|Francolinus	16704
+Francolinus	ncbi	ncbi|PQ824599.1|Francolinus	16704
+Francolinus	ncbi	ncbi|NC_011817.1|Francolinus	16694
+Francolinus	ncbi	ncbi|OP088115.1|Francolinus	510
+Francolinus	ncbi	ncbi|KX196445.1|Francolinus	16693
+Francolinus	ncbi	ncbi|EU165707.1|Francolinus	16694
+Francolinus	ncbi	ncbi|DQ868944.1|Francolinus	521
+Coturnix	ncbi	ncbi|PP212854.1|Coturnix	16696
+Coturnix	ncbi	ncbi|PP209356.1|Coturnix	16698
+Coturnix	ncbi	ncbi|NC_003408.1|Coturnix	16697
+Coturnix	ncbi	ncbi|MW574363.1|Coturnix	16702
+Coturnix	ncbi	ncbi|MW574362.1|Coturnix	16696
+Coturnix	ncbi	ncbi|MW574361.1|Coturnix	16701
+Coturnix	ncbi	ncbi|MW574360.1|Coturnix	16698
+Coturnix	ncbi	ncbi|MW574359.1|Coturnix	16700
+Coturnix	ncbi	ncbi|MW486622.1|Coturnix	668
+Coturnix	ncbi	ncbi|MW475273.1|Coturnix	221
+Coturnix	ncbi	ncbi|X57245.1|Coturnix	2814
+Coturnix	ncbi	ncbi|KX712089.1|Coturnix	16698
+Coturnix	ncbi	ncbi|KC984277.1|Coturnix	217
+Coturnix	ncbi	ncbi|KC984276.1|Coturnix	217
+Coturnix	ncbi	ncbi|JN093038.1|Coturnix	420
+Coturnix	ncbi	ncbi|AP003195.2|Coturnix	16697
+Coturnix	ncbi	ncbi|AF302070.1|Coturnix	1265
+Coturnix	ddbj	ddbj|AP003195.2|Coturnix	16697
+Columba	ncbi	ncbi|PX289968.1|Columba	17230
+Columba	ncbi	ncbi|OR757049.1|Columba	17235
+Columba	ncbi	ncbi|PQ622926.1|Columba	519
+Columba	ncbi	ncbi|OR120383.1|Columba	17279
+Columba	ncbi	ncbi|NC_048989.1|Columba	17477
+Columba	ncbi	ncbi|NC_031868.1|Columba	17179
+Columba	ncbi	ncbi|NC_031867.1|Columba	17201
+Columba	ncbi	ncbi|NC_013978.1|Columba	17229
+Columba	ncbi	ncbi|MW487992.1|Columba	17229
+Columba	ncbi	ncbi|MW862809.1|Columba	518
+Columba	ncbi	ncbi|MW862808.1|Columba	516
+Columba	ncbi	ncbi|MW862807.1|Columba	518
+Columba	ncbi	ncbi|MW862806.1|Columba	517
+Columba	ncbi	ncbi|MW862805.1|Columba	518
+Columba	ncbi	ncbi|MK043030.1|Columba	17158
+Columba	ncbi	ncbi|LC541479.1|Columba	17598
+Columba	ncbi	ncbi|LC541478.1|Columba	17361
+Columba	ncbi	ncbi|MN919176.1|Columba	17477
+Columba	ncbi	ncbi|MN122869.1|Columba	15245
+Columba	ncbi	ncbi|X87858.1|Columba	1189
+Columba	ddbj	ddbj|LC541479.1|Columba	17598
+Columba	ddbj	ddbj|LC541478.1|Columba	17361
+Streptopelia	ncbi	ncbi|PQ394782.1|Streptopelia	841
+Streptopelia	ncbi	ncbi|NC_059796.1|Streptopelia	17431
+Streptopelia	ncbi	ncbi|NC_037513.1|Streptopelia	17160
+Streptopelia	ncbi	ncbi|NC_031447.1|Streptopelia	17130
+Streptopelia	ncbi	ncbi|MT535858.1|Streptopelia	17431
+Streptopelia	ncbi	ncbi|LC541449.1|Streptopelia	17720
+Streptopelia	ncbi	ncbi|MG604899.1|Streptopelia	561
+Streptopelia	ncbi	ncbi|MG604735.1|Streptopelia	559
+Streptopelia	ncbi	ncbi|KY827037.1|Streptopelia	17102
+Streptopelia	ncbi	ncbi|KY827036.1|Streptopelia	17160
+Streptopelia	ncbi	ncbi|KX156849.1|Streptopelia	16545
+Streptopelia	ncbi	ncbi|KT182929.1|Streptopelia	17130
+Streptopelia	ncbi	ncbi|KX372273.1|Streptopelia	16957
+Streptopelia	ncbi	ncbi|KC984248.1|Streptopelia	216
+Streptopelia	ddbj	ddbj|LC541449.1|Streptopelia	17720
+Corvus	ncbi	ncbi|PV865570.1|Corvus	550
+Corvus	ncbi	ncbi|PV865558.1|Corvus	530
+Corvus	ncbi	ncbi|OR242889.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242888.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242887.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242886.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242885.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242884.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242883.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242882.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242881.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242880.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242879.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242878.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242877.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242876.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242875.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242874.1|Corvus	16930
+Corvus	ncbi	ncbi|OR242873.1|Corvus	16930
+Corvus	ncbi	ncbi|NC_069920.1|Corvus	16895
+Corvus	ddbj	ddbj|AB042378.1|Corvus	462
+Galerida	ncbi	ncbi|KF060399.1|Galerida	883
+Galerida	ncbi	ncbi|KF060398.1|Galerida	986
+Galerida	ncbi	ncbi|KF060397.1|Galerida	966
+Galerida	ncbi	ncbi|KF060396.1|Galerida	989
+Galerida	ncbi	ncbi|AY165144.1|Galerida	599
+Galerida	ncbi	ncbi|AY165126.1|Galerida	601
+Galerida	ncbi	ncbi|FJ465226.1|Galerida	485
+Galerida	ncbi	ncbi|FJ465225.1|Galerida	485
+Alauda	ncbi	ncbi|PQ451725.1|Alauda	821
+Alauda	ncbi	ncbi|PP719628.1|Alauda	17216
+Alauda	ncbi	ncbi|PP727018.1|Alauda	17127
+Alauda	ncbi	ncbi|NC_057960.1|Alauda	17055
+Alauda	ncbi	ncbi|NC_020425.1|Alauda	17018
+Alauda	ncbi	ncbi|MW304005.1|Alauda	17055
+Alauda	ncbi	ncbi|KF060362.1|Alauda	939
+Alauda	ncbi	ncbi|KF060361.1|Alauda	749
+Alauda	ncbi	ncbi|JQ322641.1|Alauda	17018
+Alauda	ncbi	ncbi|AY165131.1|Alauda	575
+Alauda	ncbi	ncbi|FJ465185.1|Alauda	485
+Alauda	ncbi	ncbi|FJ465184.1|Alauda	485
+Alauda	ncbi	ncbi|FJ465183.1|Alauda	485
+Ammomanes	ncbi	ncbi|KF060353.1|Ammomanes	979
+Ammomanes	ncbi	ncbi|KF060352.1|Ammomanes	880
+Ammomanes	ncbi	ncbi|KF060351.1|Ammomanes	989
+Ammomanes	ncbi	ncbi|AY165135.1|Ammomanes	600
+Ammomanes	ncbi	ncbi|AY165127.1|Ammomanes	582
+Ammomanes	ncbi	ncbi|AY165125.1|Ammomanes	600
+Ammomanes	ncbi	ncbi|FJ465187.1|Ammomanes	484
+Cursorius	ncbi	ncbi|DQ385294.1|Cursorius	1597
+Vanellus	ncbi	ncbi|MW303998.1|Vanellus	17078
+Vanellus	ncbi	ncbi|NC_025637.1|Vanellus	16795
+Vanellus	ncbi	ncbi|NC_025514.1|Vanellus	17074
+Vanellus	ncbi	ncbi|KM873665.1|Vanellus	17135
+Vanellus	ncbi	ncbi|KM577158.1|Vanellus	16795
+Vanellus	ncbi	ncbi|KM404175.1|Vanellus	17074
+Vanellus	ncbi	ncbi|DQ674603.1|Vanellus	1597
+Grus	ncbi	ncbi|NC_020579.1|Grus	16646
+Grus	ncbi	ncbi|NC_020578.1|Grus	16650
+Grus	ncbi	ncbi|NC_020577.1|Grus	16649
+Grus	ncbi	ncbi|NC_020576.1|Grus	16651
+Grus	ncbi	ncbi|NC_020575.1|Grus	16715
+Grus	ncbi	ncbi|NC_020571.1|Grus	16677
+Grus	ncbi	ncbi|MZ061609.1|Grus	563
+Grus	ncbi	ncbi|MZ061608.1|Grus	563
+Grus	ncbi	ncbi|MZ040194.1|Grus	563
+Grus	ncbi	ncbi|MZ040193.1|Grus	563
+Grus	ncbi	ncbi|MZ040192.1|Grus	563
+Grus	ncbi	ncbi|MZ040191.1|Grus	563
+Grus	ncbi	ncbi|MZ040190.1|Grus	563
+Grus	ncbi	ncbi|MZ040189.1|Grus	563
+Grus	ncbi	ncbi|MZ040188.1|Grus	563
+Grus	ncbi	ncbi|MZ040187.1|Grus	563
+Grus	ncbi	ncbi|MZ040186.1|Grus	563
+Grus	ncbi	ncbi|MZ040185.1|Grus	563
+Grus	ncbi	ncbi|MZ040184.1|Grus	563
+Grus	ncbi	ncbi|MT985561.1|Grus	16496
+Grus	ddbj	ddbj|LC541481.1|Grus	16725
+Grus	ddbj	ddbj|LC541480.1|Grus	16655
+Anas	ncbi	ncbi|LC880101.1|Anas	16603
+Anas	ncbi	ncbi|PX112823.1|Anas	351
+Anas	ncbi	ncbi|PV911318.1|Anas	307
+Anas	ncbi	ncbi|PQ726986.1|Anas	16603
+Anas	ncbi	ncbi|PQ726985.1|Anas	16600
+Anas	ncbi	ncbi|PQ726980.1|Anas	16604
+Anas	ncbi	ncbi|PQ726979.1|Anas	16603
+Anas	ncbi	ncbi|PP929804.1|Anas	15554
+Anas	ncbi	ncbi|PP929803.1|Anas	15554
+Anas	ncbi	ncbi|PP929802.1|Anas	15554
+Anas	ncbi	ncbi|PP929801.1|Anas	15554
+Anas	ncbi	ncbi|PP929800.1|Anas	15554
+Anas	ncbi	ncbi|PP929799.1|Anas	15554
+Anas	ncbi	ncbi|PP929798.1|Anas	15554
+Anas	ncbi	ncbi|PP929797.1|Anas	15554
+Anas	ncbi	ncbi|PP929796.1|Anas	15554
+Anas	ncbi	ncbi|PP929795.1|Anas	15554
+Anas	ncbi	ncbi|PP929794.1|Anas	15554
+Anas	ncbi	ncbi|PP929793.1|Anas	15554
+Anas	ncbi	ncbi|PP929792.1|Anas	15554
+Anas	ddbj	ddbj|LC880101.1|Anas	16603
+Tadorna	ncbi	ncbi|PV440200.1|Tadorna	15455
+Tadorna	ncbi	ncbi|PQ723613.1|Tadorna	16609
+Tadorna	ncbi	ncbi|PQ723607.1|Tadorna	16610
+Tadorna	ncbi	ncbi|PQ496705.1|Tadorna	365
+Tadorna	ncbi	ncbi|NC_024750.1|Tadorna	16604
+Tadorna	ncbi	ncbi|NC_024640.1|Tadorna	16639
+Tadorna	ncbi	ncbi|KU140668.1|Tadorna	16622
+Tadorna	ncbi	ncbi|KF684946.1|Tadorna	16639
+Tadorna	ncbi	ncbi|KJ794187.1|Tadorna	16604
+Tadorna	ncbi	ncbi|KC984272.1|Tadorna	218
+Gyps	ncbi	ncbi|NC_036050.1|Gyps	18094
+Gyps	ncbi	ncbi|MF683387.1|Gyps	16908
+Gyps	ncbi	ncbi|KY594709.1|Gyps	17381
+Gyps	ncbi	ncbi|KX893247.1|Gyps	18094
+Neophron	ncbi	ncbi|AF173581.1|Neophron	2662
+Neophron	ncbi	ncbi|EU144037.1|Neophron	546
+Neophron	ncbi	ncbi|L33381.1|Neophron	1182
+Aquila	ncbi	ncbi|PV670917.1|Aquila	17731
+Aquila	ncbi	ncbi|PX112825.1|Aquila	338
+Aquila	ncbi	ncbi|PX112824.1|Aquila	329
+Aquila	ncbi	ncbi|MT319112.1|Aquila	17472
+Aquila	ncbi	ncbi|NC_045042.1|Aquila	18450
+Aquila	ncbi	ncbi|NC_035806.1|Aquila	18067
+Aquila	ncbi	ncbi|NC_029188.1|Aquila	18513
+Aquila	ncbi	ncbi|NC_024087.1|Aquila	17332
+Aquila	ncbi	ncbi|MZ595097.1|Aquila	17324
+Aquila	ncbi	ncbi|MN356391.1|Aquila	2847
+Aquila	ncbi	ncbi|MK860035.1|Aquila	18450
+Aquila	ncbi	ncbi|MG873530.1|Aquila	17494
+Aquila	ncbi	ncbi|MK453378.1|Aquila	17284
+Aquila	ncbi	ncbi|KU646835.1|Aquila	18067
+Aquila	ncbi	ncbi|KP329567.1|Aquila	18513
+Aquila	ncbi	ncbi|KF905228.1|Aquila	17332
+Aquila	ncbi	ncbi|EU144031.1|Aquila	562
+Buteo	ncbi	ncbi|NC_029377.1|Buteo	18079
+Buteo	ncbi	ncbi|NC_029189.1|Buteo	18559
+Buteo	ncbi	ncbi|NC_003128.3|Buteo	18674
+Buteo	ncbi	ncbi|MN122916.1|Buteo	13998
+Buteo	ncbi	ncbi|AF380305.2|Buteo	18674
+Buteo	ncbi	ncbi|AY274074.1|Buteo	2852
+Buteo	ncbi	ncbi|KP337337.1|Buteo	18559
+Buteo	ncbi	ncbi|KT935541.1|Buteo	18079
+Buteo	ncbi	ncbi|KM364882.1|Buteo	18231
+Buteo	ncbi	ncbi|GQ264646.1|Buteo	2638
+Buteo	ncbi	ncbi|GQ264645.1|Buteo	2638
+Buteo	ncbi	ncbi|GQ264643.1|Buteo	2638
+Buteo	ncbi	ncbi|GQ264638.1|Buteo	2635
+Buteo	ncbi	ncbi|GQ264637.1|Buteo	2635
+Buteo	ncbi	ncbi|GQ264636.1|Buteo	2635
+Buteo	ncbi	ncbi|GQ264635.1|Buteo	2635
+Buteo	ncbi	ncbi|GQ264632.1|Buteo	2636
+Buteo	ncbi	ncbi|GQ264631.1|Buteo	2637
+Buteo	ncbi	ncbi|GQ264630.1|Buteo	2633
+Buteo	ncbi	ncbi|GQ264629.1|Buteo	2633
+Falco	ncbi	ncbi|LC880099.1|Falco	17649
+Falco	ncbi	ncbi|JQ627249.1|Falco	582
+Falco	ncbi	ncbi|NC_057089.1|Falco	17678
+Falco	ncbi	ncbi|NC_054728.1|Falco	17652
+Falco	ncbi	ncbi|NC_039842.1|Falco	17464
+Falco	ncbi	ncbi|NC_029359.1|Falco	18218
+Falco	ncbi	ncbi|NC_026715.1|Falco	18059
+Falco	ncbi	ncbi|NC_025579.1|Falco	17516
+Falco	ncbi	ncbi|NC_011307.1|Falco	17663
+Falco	ncbi	ncbi|NC_008547.1|Falco	17507
+Falco	ncbi	ncbi|NC_000878.1|Falco	18068
+Falco	ncbi	ncbi|MN431594.1|Falco	17922
+Falco	ncbi	ncbi|MW266990.1|Falco	17678
+Falco	ncbi	ncbi|MN122821.1|Falco	15276
+Falco	ncbi	ncbi|KX987839.1|Falco	17464
+Falco	ncbi	ncbi|EU196361.1|Falco	17663
+Falco	ncbi	ncbi|AF090338.1|Falco	18068
+Falco	ncbi	ncbi|DQ780880.1|Falco	17507
+Falco	ncbi	ncbi|KM251414.1|Falco	17370
+Falco	ncbi	ncbi|KT989235.1|Falco	18218
+Falco	ddbj	ddbj|LC880099.1|Falco	17649
+Athene	ncbi	ncbi|PV911322.1|Athene	307
+Athene	ncbi	ncbi|MN651450.1|Athene	17772
+Athene	ncbi	ncbi|MN122903.1|Athene	15776
+Athene	ncbi	ncbi|KF961185.1|Athene	16194
+Bubulcus	ncbi	ncbi|OR757055.1|Bubulcus	18961
+Bubulcus	ncbi	ncbi|OR757054.1|Bubulcus	18939
+Bubulcus	ncbi	ncbi|NC_025917.1|Bubulcus	18959
+Bubulcus	ncbi	ncbi|KJ722534.1|Bubulcus	17255
+Bubulcus	ncbi	ncbi|KJ190945.1|Bubulcus	18959
+Bubulcus	ncbi	ncbi|DQ485838.1|Bubulcus	1588
+Acridotheres	ncbi	ncbi|PX997172.1|Acridotheres	1598
+Acridotheres	ncbi	ncbi|PX997171.1|Acridotheres	1598
+Acridotheres	ncbi	ncbi|PX997170.1|Acridotheres	1598
+Acridotheres	ncbi	ncbi|PX997169.1|Acridotheres	1598
+Acridotheres	ncbi	ncbi|PV082143.1|Acridotheres	1598
+Acridotheres	ncbi	ncbi|PV082142.1|Acridotheres	1598
+Acridotheres	ncbi	ncbi|PV082141.1|Acridotheres	1598
+Acridotheres	ncbi	ncbi|PV082140.1|Acridotheres	1598
+Acridotheres	ncbi	ncbi|PV911315.1|Acridotheres	308
+Acridotheres	ncbi	ncbi|PQ834279.1|Acridotheres	577
+Acridotheres	ncbi	ncbi|PP213040.1|Acridotheres	1598
+Acridotheres	ncbi	ncbi|NC_015613.1|Acridotheres	16820
+Acridotheres	ncbi	ncbi|NC_015195.1|Acridotheres	16822
+Acridotheres	ncbi	ncbi|OK542103.1|Acridotheres	16822
+Acridotheres	ncbi	ncbi|JF810423.1|Acridotheres	16820
+Acridotheres	ncbi	ncbi|HQ915864.1|Acridotheres	16822
+Acridotheres	ncbi	ncbi|FJ465180.1|Acridotheres	446
+Acridotheres	ncbi	ncbi|FJ465179.1|Acridotheres	458
+Passer	ncbi	ncbi|NC_029344.1|Passer	16782
+Passer	ncbi	ncbi|NC_025611.1|Passer	16802
+Passer	ncbi	ncbi|NC_024821.1|Passer	16887
+Passer	ncbi	ncbi|MZ736659.1|Passer	16906
+Passer	ncbi	ncbi|MW495245.1|Passer	16904
+Passer	ncbi	ncbi|MT012844.1|Passer	237
+Passer	ncbi	ncbi|MN356394.1|Passer	16804
+Passer	ncbi	ncbi|MH211399.1|Passer	16807
+Passer	ncbi	ncbi|MH211398.1|Passer	16887
+Passer	ncbi	ncbi|MH211397.1|Passer	16888
+Passer	ncbi	ncbi|MH211396.1|Passer	16886
+Passer	ncbi	ncbi|KX109619.1|Passer	823
+Passer	ncbi	ncbi|AF094639.1|Passer	486
+Passer	ncbi	ncbi|KT895996.1|Passer	16782
+Passer	ncbi	ncbi|KM078784.1|Passer	16802
+Passer	ncbi	ncbi|KM577704.1|Passer	16904
+Passer	ncbi	ncbi|JX486030.1|Passer	16887
+Passer	ncbi	ncbi|KC984241.1|Passer	216
+Passer	ncbi	ncbi|FJ465250.1|Passer	421
+Passer	ncbi	ncbi|FJ465249.1|Passer	481
+Passer	ddbj	ddbj|AB042393.1|Passer	463
+Pavo	ncbi	ncbi|PV034257.1|Pavo	560
+Pavo	ncbi	ncbi|PP981420.1|Pavo	437
+Pavo	ncbi	ncbi|NC_024533.1|Pavo	16686
+Pavo	ncbi	ncbi|NC_012897.1|Pavo	16698
+Pavo	ncbi	ncbi|EU417811.1|Pavo	16698
+Pavo	ncbi	ncbi|KF444060.1|Pavo	16686
+Syrmaticus	ncbi	ncbi|PV925802.1|Syrmaticus	16684
+Syrmaticus	ncbi	ncbi|PV034255.1|Syrmaticus	557
+Syrmaticus	ncbi	ncbi|PP898113.1|Syrmaticus	16685
+Syrmaticus	ncbi	ncbi|NC_010767.1|Syrmaticus	16690
+Syrmaticus	ncbi	ncbi|NC_010770.1|Syrmaticus	16678
+Syrmaticus	ncbi	ncbi|NC_010774.1|Syrmaticus	16686
+Syrmaticus	ncbi	ncbi|NC_010771.1|Syrmaticus	16688
+Syrmaticus	ncbi	ncbi|MZ042385.1|Syrmaticus	566
+Syrmaticus	ncbi	ncbi|MZ042384.1|Syrmaticus	566
+Syrmaticus	ncbi	ncbi|MZ042383.1|Syrmaticus	566
+Syrmaticus	ncbi	ncbi|MZ042382.1|Syrmaticus	566
+Syrmaticus	ncbi	ncbi|MZ042381.1|Syrmaticus	566
+Syrmaticus	ncbi	ncbi|MZ042380.1|Syrmaticus	566
+Syrmaticus	ncbi	ncbi|MZ042379.1|Syrmaticus	566
+Syrmaticus	ncbi	ncbi|MZ042378.1|Syrmaticus	566
+Syrmaticus	ncbi	ncbi|MZ042377.1|Syrmaticus	566
+Syrmaticus	ncbi	ncbi|AB164625.1|Syrmaticus	16686
+Syrmaticus	ncbi	ncbi|AB164624.1|Syrmaticus	16688
+Syrmaticus	ncbi	ncbi|AB164623.1|Syrmaticus	16678
+Syrmaticus	ncbi	ncbi|AB164622.1|Syrmaticus	16690
+Syrmaticus	ddbj	ddbj|AB164625.1|Syrmaticus	16686
+Syrmaticus	ddbj	ddbj|AB164624.1|Syrmaticus	16688
+Syrmaticus	ddbj	ddbj|AB164623.1|Syrmaticus	16678
+Syrmaticus	ddbj	ddbj|AB164622.1|Syrmaticus	16690
+Anthus	ncbi	ncbi|PQ723582.1|Anthus	16693
+Anthus	ncbi	ncbi|OR242825.1|Anthus	16871
+Anthus	ncbi	ncbi|OR242824.1|Anthus	16871
+Anthus	ncbi	ncbi|OR242823.1|Anthus	16871
+Anthus	ncbi	ncbi|OR242822.1|Anthus	16871
+Anthus	ncbi	ncbi|OR242821.1|Anthus	16871
+Anthus	ncbi	ncbi|OR242820.1|Anthus	16871
+Anthus	ncbi	ncbi|OR242819.1|Anthus	16871
+Anthus	ncbi	ncbi|OR242818.1|Anthus	16871
+Anthus	ncbi	ncbi|OR242817.1|Anthus	16871
+Anthus	ncbi	ncbi|OR242816.1|Anthus	16871
+Anthus	ncbi	ncbi|NC_061412.1|Anthus	17299
+Anthus	ncbi	ncbi|NC_041109.1|Anthus	16871
+Anthus	ncbi	ncbi|NC_029137.1|Anthus	16851
+Anthus	ncbi	ncbi|MN814327.1|Anthus	17299
+Anthus	ncbi	ncbi|MW442839.1|Anthus	16752
+Anthus	ncbi	ncbi|MT410931.1|Anthus	16019
+Anthus	ncbi	ncbi|MH593382.1|Anthus	16871
+Anthus	ncbi	ncbi|KX189345.1|Anthus	16886
+Anthus	ncbi	ncbi|KC545397.1|Anthus	16851
+Saxicola	ncbi	ncbi|BK068773.1|Saxicola	16764
+Saxicola	ncbi	ncbi|BK068772.1|Saxicola	16780
+Saxicola	ncbi	ncbi|BK068771.1|Saxicola	16777
+Saxicola	ncbi	ncbi|BK068770.1|Saxicola	16787
+Saxicola	ncbi	ncbi|BK068769.1|Saxicola	16780
+Saxicola	ncbi	ncbi|PV911393.1|Saxicola	307
+Saxicola	ncbi	ncbi|PQ594835.1|Saxicola	16804
+Saxicola	ncbi	ncbi|PQ600723.1|Saxicola	17891
+Saxicola	ncbi	ncbi|MN356403.1|Saxicola	15680
+Saxicola	ncbi	ncbi|JX255934.1|Saxicola	542
+Saxicola	ncbi	ncbi|JX255933.1|Saxicola	543
+Saxicola	ncbi	ncbi|AF151424.1|Saxicola	507
+Lanius	ncbi	ncbi|OR885306.1|Lanius	16820
+Lanius	ncbi	ncbi|PQ451724.1|Lanius	817
+Lanius	ncbi	ncbi|NC_051030.1|Lanius	16947
+Lanius	ncbi	ncbi|NC_039818.1|Lanius	16817
+Lanius	ncbi	ncbi|NC_030604.1|Lanius	16820
+Lanius	ncbi	ncbi|NC_028333.1|Lanius	16821
+Lanius	ncbi	ncbi|NC_027655.1|Lanius	16819
+Lanius	ncbi	ncbi|NC_021105.1|Lanius	16820
+Lanius	ncbi	ncbi|MN356223.1|Lanius	16947
+Lanius	ncbi	ncbi|MN122863.1|Lanius	16820
+Lanius	ncbi	ncbi|MN122925.1|Lanius	16932
+Lanius	ncbi	ncbi|LC428205.1|Lanius	16817
+Lanius	ncbi	ncbi|AF094614.1|Lanius	861
+Lanius	ncbi	ncbi|KU058639.1|Lanius	16820
+Lanius	ncbi	ncbi|KU884610.1|Lanius	16833
+Lanius	ncbi	ncbi|KP995437.1|Lanius	16819
+Lanius	ncbi	ncbi|KT004451.1|Lanius	16821
+Lanius	ncbi	ncbi|JX486029.1|Lanius	16820
+Lanius	ncbi	ncbi|JQ239195.1|Lanius	525
+Lanius	ncbi	ncbi|FJ465235.1|Lanius	482
+Lanius	ddbj	ddbj|LC428205.1|Lanius	16817
+Lanius	ddbj	ddbj|AB042381.1|Lanius	462
+Merops	ncbi	ncbi|NC_034642.1|Merops	18295
+Merops	ncbi	ncbi|MN122929.1|Merops	13884
+Merops	ncbi	ncbi|MK060137.1|Merops	14932
+Merops	ncbi	ncbi|KU821702.1|Merops	18295
+Upupa	ncbi	ncbi|PV911399.1|Upupa	309
+Upupa	ncbi	ncbi|PQ451726.1|Upupa	799
+Upupa	ncbi	ncbi|PP228216.1|Upupa	16764
+Upupa	ncbi	ncbi|NC_028178.1|Upupa	16562
+Upupa	ncbi	ncbi|MN356316.1|Upupa	17709
+Upupa	ncbi	ncbi|MK060147.1|Upupa	15515
+Upupa	ncbi	ncbi|KT356220.1|Upupa	16562
+Upupa	ncbi	ncbi|AF173597.1|Upupa	2646

@@ -1,0 +1,90 @@
+Aquila rapax: records=6 amplicons=0
+Homo sapiens: records=24 amplicons=19
+Gazella bennettii: records=2 amplicons=1
+Antilope cervicapra: records=7 amplicons=4
+Boselaphus tragocamelus: records=5 amplicons=2
+Vulpes vulpes: records=14 amplicons=2
+Vulpes bengalensis: records=1 amplicons=1
+Felis silvestris: records=20 amplicons=19
+Herpestes edwardsii: records=2 amplicons=2
+Herpestes javanicus: records=3 amplicons=3
+Lepus nigricollis: records=1 amplicons=1
+Meriones hurrianae: records=0 amplicons=0
+Gerbillus gleadowi: records=0 amplicons=0
+Gerbillus nanus: records=1 amplicons=1
+Tatera indica: records=1 amplicons=1
+Millardia gleadowi: records=0 amplicons=0
+Hemiechinus collaris: records=0 amplicons=0
+Paraechinus micropus: records=1 amplicons=0
+Funambulus pennantii: records=11 amplicons=8
+Capra hircus: records=19 amplicons=12
+Ovis aries: records=28 amplicons=9
+Bos taurus: records=29 amplicons=28
+Bubalus bubalis: records=19 amplicons=19
+Camelus dromedarius: records=0 amplicons=0
+Equus asinus: records=21 amplicons=11
+Canis lupus familiaris: records=30 amplicons=21
+Gallus gallus: records=22 amplicons=20
+Saara hardwickii: records=3 amplicons=3
+Varanus bengalensis: records=13 amplicons=4
+Varanus griseus: records=3 amplicons=2
+Bufoniceps laungwalaensis: records=0 amplicons=0
+Acanthodactylus cantoris: records=5 amplicons=2
+Ophiomorus tridactylus: records=0 amplicons=0
+Crossobamon orientalis: records=5 amplicons=1
+Cyrtopodion scabrum: records=5 amplicons=3
+Hemidactylus flaviviridis: records=20 amplicons=5
+Calotes versicolor: records=6 amplicons=2
+Echis carinatus: records=15 amplicons=8
+Lytorhynchus paradoxus: records=0 amplicons=0
+Spalerosophis arenarius: records=0 amplicons=0
+Ardeotis: records=4 amplicons=3
+Chlamydotis: records=4 amplicons=4
+Pterocles: records=12 amplicons=9
+Ortygornis: records=0 amplicons=0
+Francolinus: records=0 amplicons=0
+Coturnix: records=20 amplicons=9
+Columba: records=21 amplicons=6
+Streptopelia: records=19 amplicons=10
+Corvus: records=21 amplicons=19
+Galerida: records=0 amplicons=0
+Alauda: records=5 amplicons=5
+Ammomanes: records=1 amplicons=1
+Cursorius: records=1 amplicons=1
+Vanellus: records=18 amplicons=9
+Grus: records=24 amplicons=8
+Anas: records=21 amplicons=11
+Tadorna: records=15 amplicons=10
+Gyps: records=4 amplicons=4
+Neophron: records=2 amplicons=1
+Aquila: records=16 amplicons=11
+Buteo: records=21 amplicons=9
+Falco: records=25 amplicons=9
+Athene: records=19 amplicons=7
+Bubulcus: records=7 amplicons=6
+Acridotheres: records=10 amplicons=9
+Passer: records=21 amplicons=10
+Pavo: records=17 amplicons=10
+Syrmaticus: records=16 amplicons=15
+Anthus: records=15 amplicons=14
+Saxicola: records=18 amplicons=14
+Lanius: records=2 amplicons=1
+Merops: records=17 amplicons=15
+Upupa: records=8 amplicons=8
+Rebuilt 228 amplicons; taxa covered 59/73
+Still missing:
+          scientific_name  n_records
+             Aquila rapax          6
+       Meriones hurrianae          0
+       Gerbillus gleadowi          0
+       Millardia gleadowi          0
+     Hemiechinus collaris          0
+     Paraechinus micropus          1
+      Camelus dromedarius          0
+Bufoniceps laungwalaensis          0
+   Ophiomorus tridactylus          0
+   Lytorhynchus paradoxus          0
+  Spalerosophis arenarius          0
+               Ortygornis          0
+              Francolinus          0
+                 Galerida          0

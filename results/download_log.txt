@@ -1,0 +1,57 @@
+/Users/varunkher/Desktop/Work/Metabarcoding/env/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+taxa:   0%|          | 0/73 [00:00<?, ?it/s]taxa:   1%|▏         | 1/73 [00:15<18:01, 15.02s/it]taxa:   3%|▎         | 2/73 [00:29<17:36, 14.88s/it]taxa:   4%|▍         | 3/73 [00:40<15:22, 13.17s/it]taxa:   5%|▌         | 4/73 [00:54<15:20, 13.33s/it]taxa:   7%|▋         | 5/73 [01:06<14:24, 12.71s/it]taxa:   8%|▊         | 6/73 [01:18<14:01, 12.56s/it]taxa:  10%|▉         | 7/73 [01:27<12:42, 11.56s/it]taxa:  11%|█         | 8/73 [01:39<12:35, 11.62s/it]taxa:  12%|█▏        | 9/73 [01:51<12:35, 11.81s/it]taxa:  14%|█▎        | 10/73 [02:02<12:03, 11.49s/it]taxa:  15%|█▌        | 11/73 [02:12<11:30, 11.14s/it]taxa:  16%|█▋        | 12/73 [02:21<10:35, 10.42s/it]taxa:  18%|█▊        | 13/73 [02:30<09:46,  9.77s/it]taxa:  19%|█▉        | 14/73 [02:40<09:52, 10.04s/it]taxa:  21%|██        | 15/73 [02:51<09:51, 10.20s/it]taxa:  22%|██▏       | 16/73 [03:01<09:38, 10.15s/it]taxa:  23%|██▎       | 17/73 [03:10<09:18,  9.97s/it]taxa:  25%|██▍       | 18/73 [03:21<09:15, 10.10s/it]taxa:  26%|██▌       | 19/73 [03:32<09:31, 10.59s/it]taxa:  27%|██▋       | 20/73 [04:32<22:23, 25.36s/it]taxa:  29%|██▉       | 21/73 [04:45<18:45, 21.65s/it]taxa:  30%|███       | 22/73 [04:59<16:19, 19.20s/it]taxa:  32%|███▏      | 23/73 [05:12<14:29, 17.39s/it]taxa:  33%|███▎      | 24/73 [05:57<20:53, 25.58s/it]taxa:  34%|███▍      | 25/73 [07:08<31:29, 39.36s/it]taxa:  36%|███▌      | 26/73 [07:34<27:42, 35.38s/it]taxa:  37%|███▋      | 27/73 [08:14<28:01, 36.56s/it]taxa:  38%|███▊      | 28/73 [08:38<24:40, 32.89s/it]taxa:  40%|███▉      | 29/73 [08:48<19:08, 26.09s/it]taxa:  41%|████      | 30/73 [08:58<15:17, 21.34s/it]taxa:  42%|████▏     | 31/73 [09:08<12:28, 17.81s/it]taxa:  44%|████▍     | 32/73 [09:18<10:33, 15.46s/it]taxa:  45%|████▌     | 33/73 [09:27<08:56, 13.41s/it]taxa:  47%|████▋     | 34/73 [09:39<08:34, 13.19s/it]taxa:  48%|████▊     | 35/73 [09:52<08:12, 12.95s/it]taxa:  49%|████▉     | 36/73 [10:02<07:31, 12.20s/it]taxa:  51%|█████     | 37/73 [10:14<07:20, 12.23s/it]taxa:  52%|█████▏    | 38/73 [10:25<06:53, 11.80s/it]taxa:  53%|█████▎    | 39/73 [10:35<06:21, 11.23s/it]taxa:  55%|█████▍    | 40/73 [10:45<05:57, 10.83s/it]taxa:  56%|█████▌    | 41/73 [10:56<05:44, 10.75s/it]taxa:  58%|█████▊    | 42/73 [11:55<13:10, 25.51s/it]taxa:  59%|█████▉    | 43/73 [12:25<13:19, 26.64s/it]taxa:  60%|██████    | 44/73 [12:46<12:03, 24.95s/it]taxa:  62%|██████▏   | 45/73 [12:56<09:34, 20.52s/it]taxa:  63%|██████▎   | 46/73 [14:50<21:48, 48.46s/it]taxa:  64%|██████▍   | 47/73 [17:17<33:54, 78.25s/it]taxa:  66%|██████▌   | 48/73 [18:02<28:24, 68.19s/it]taxa:  67%|██████▋   | 49/73 [18:19<21:05, 52.73s/it]taxa:  68%|██████▊   | 50/73 [18:28<15:15, 39.82s/it]taxa:  70%|██████▉   | 51/73 [18:39<11:24, 31.11s/it]taxa:  71%|███████   | 52/73 [18:49<08:39, 24.73s/it]taxa:  73%|███████▎  | 53/73 [18:59<06:48, 20.40s/it]taxa:  74%|███████▍  | 54/73 [19:35<07:55, 25.04s/it]taxa:  75%|███████▌  | 55/73 [20:35<10:38, 35.46s/it]taxa:  77%|███████▋  | 56/73 [21:55<13:47, 48.70s/it]taxa:  78%|███████▊  | 57/73 [22:05<09:54, 37.18s/it]taxa:  79%|███████▉  | 58/73 [22:16<07:18, 29.23s/it]taxa:  81%|████████  | 59/73 [22:26<05:29, 23.53s/it]taxa:  82%|████████▏ | 60/73 [22:38<04:22, 20.22s/it]taxa:  84%|████████▎ | 61/73 [23:14<05:00, 25.02s/it]taxa:  85%|████████▍ | 62/73 [25:07<09:23, 51.25s/it]taxa:  86%|████████▋ | 63/73 [25:32<07:15, 43.53s/it]taxa:  88%|████████▊ | 64/73 [25:43<05:03, 33.75s/it]taxa:  89%|████████▉ | 65/73 [26:11<04:14, 31.82s/it]taxa:  90%|█████████ | 66/73 [26:49<03:57, 33.90s/it]taxa:  92%|█████████▏| 67/73 [27:00<02:42, 27.02s/it]taxa:  93%|█████████▎| 68/73 [27:13<01:53, 22.62s/it]taxa:  95%|█████████▍| 69/73 [27:24<01:17, 19.30s/it]taxa:  96%|█████████▌| 70/73 [27:35<00:50, 16.68s/it]taxa:  97%|█████████▋| 71/73 [28:16<00:47, 23.94s/it]taxa:  99%|█████████▊| 72/73 [30:49<01:02, 62.62s/it]taxa: 100%|██████████| 73/73 [31:00<00:00, 47.16s/it]taxa: 100%|██████████| 73/73 [31:00<00:00, 25.48s/it]
+  NCBI fetch fail Camelus dromedarius: IncompleteRead(0 bytes read)
+  NCBI fetch fail Francolinus: IncompleteRead(0 bytes read)
+  NCBI fetch fail Lanius: IncompleteRead(0 bytes read)
+Wrote 36 amplicon refs to /Users/varunkher/Desktop/Work/Metabarcoding/Reference_data/12sV5/reference_12SVmod.fasta
+Taxa with 0 amplicons: 48
+          scientific_name  n_records
+             Aquila rapax          6
+        Gazella bennettii          2
+      Antilope cervicapra          7
+  Boselaphus tragocamelus          5
+       Vulpes bengalensis          1
+         Felis silvestris         20
+      Herpestes edwardsii          2
+      Herpestes javanicus          3
+       Meriones hurrianae          0
+       Gerbillus gleadowi          0
+          Gerbillus nanus          1
+            Tatera indica          1
+       Millardia gleadowi          0
+     Hemiechinus collaris          0
+     Paraechinus micropus          1
+     Funambulus pennantii         11
+               Ovis aries         28
+          Bubalus bubalis         19
+      Camelus dromedarius          0
+             Equus asinus         21
+Bufoniceps laungwalaensis          0
+   Ophiomorus tridactylus          0
+Hemidactylus flaviviridis         20
+          Echis carinatus         15
+   Lytorhynchus paradoxus          0
+  Spalerosophis arenarius          0
+                 Ardeotis          4
+              Chlamydotis          4
+                Pterocles         12
+               Ortygornis          0
+              Francolinus          0
+                 Coturnix         20
+                  Columba         21
+                 Galerida          0
+                   Alauda          5
+                Ammomanes          1
+                Cursorius          1
+                 Vanellus         18
+                  Tadorna         15
+                     Gyps          4
+                 Neophron          2
+                   Athene         19
+                 Bubulcus          7
+             Acridotheres         10
+                   Anthus         15
+                   Lanius          2
+                   Merops         17
+                    Upupa          8

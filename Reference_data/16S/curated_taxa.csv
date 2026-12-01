@@ -1,0 +1,74 @@
+taxon_id,scientific_name,common_name,class,rank_target,category,domestic,notes
+host_Aquila_rapax,Aquila rapax,Tawny Eagle,Aves,species,host,no,Predator host DNA
+contam_Homo_sapiens,Homo sapiens,Human,Mammalia,species,contaminant,no,Lab/field contaminant
+mam_Gazella_bennettii,Gazella bennettii,Chinkara,Mammalia,species,prey_wild,no,DNP flagship ungulate
+mam_Antilope_cervicapra,Antilope cervicapra,Blackbuck,Mammalia,species,prey_wild,no,Thar grasslands
+mam_Boselaphus_tragocamelus,Boselaphus tragocamelus,Nilgai,Mammalia,species,prey_wild,no,Scavenge/possible
+mam_Vulpes_vulpes,Vulpes vulpes,Desert fox,Mammalia,species,prey_wild,no,V. v. pusilla in Thar
+mam_Vulpes_bengalensis,Vulpes bengalensis,Indian fox,Mammalia,species,prey_wild,no,
+mam_Felis_silvestris,Felis silvestris,Desert cat,Mammalia,species,prey_wild,no,F. s. ornata
+mam_Herpestes_edwardsii,Herpestes edwardsii,Indian grey mongoose,Mammalia,species,prey_wild,no,
+mam_Herpestes_javanicus,Herpestes javanicus,Small Indian mongoose,Mammalia,species,prey_wild,no,
+mam_Lepus_nigricollis,Lepus nigricollis,Indian hare,Mammalia,species,prey_wild,no,Desert hare subspecies
+mam_Meriones_hurrianae,Meriones hurrianae,Indian desert gerbil,Mammalia,species,prey_wild,no,
+mam_Gerbillus_gleadowi,Gerbillus gleadowi,Hairy-footed gerbil,Mammalia,species,prey_wild,no,
+mam_Gerbillus_nanus,Gerbillus nanus,Balochistan gerbil,Mammalia,species,prey_wild,no,
+mam_Tatera_indica,Tatera indica,Indian gerbil,Mammalia,species,prey_wild,no,
+mam_Millardia_gleadowi,Millardia gleadowi,Sand-coloured rat,Mammalia,species,prey_wild,no,
+mam_Hemiechinus_collaris,Hemiechinus collaris,Long-eared hedgehog,Mammalia,species,prey_wild,no,
+mam_Paraechinus_micropus,Paraechinus micropus,Indian hedgehog,Mammalia,species,prey_wild,no,
+mam_Funambulus_pennantii,Funambulus pennantii,Northern palm squirrel,Mammalia,species,prey_wild,no,
+dom_Capra_hircus,Capra hircus,Domestic goat,Mammalia,species,livestock,yes,
+dom_Ovis_aries,Ovis aries,Domestic sheep,Mammalia,species,livestock,yes,
+dom_Bos_taurus,Bos taurus,Cattle,Mammalia,species,livestock,yes,Includes zebu hybrids as Bos
+dom_Bubalus_bubalis,Bubalus bubalis,Water buffalo,Mammalia,species,livestock,yes,
+dom_Camelus_dromedarius,Camelus dromedarius,Dromedary camel,Mammalia,species,livestock,yes,
+dom_Equus_asinus,Equus asinus,Donkey,Mammalia,species,livestock,yes,
+dom_Canis_lupus_familiaris,Canis lupus familiaris,Domestic dog,Mammalia,species,livestock,yes,Search also Canis familiaris
+dom_Gallus_gallus,Gallus gallus,Chicken,Aves,species,livestock,yes,Poultry
+rep_Saara_hardwickii,Saara hardwickii,Indian spiny-tailed lizard,Reptilia,species,prey_wild,no,Key Thar prey; syn. Uromastyx hardwickii
+rep_Varanus_bengalensis,Varanus bengalensis,Bengal monitor,Reptilia,species,prey_wild,no,
+rep_Varanus_griseus,Varanus griseus,Desert monitor,Reptilia,species,prey_wild,no,
+rep_Bufoniceps_laungwalaensis,Bufoniceps laungwalaensis,Laungwala toad-headed agama,Reptilia,species,prey_wild,no,DNP endemic
+rep_Acanthodactylus_cantoris,Acanthodactylus cantoris,Indian fringe-toed lizard,Reptilia,species,prey_wild,no,
+rep_Ophiomorus_tridactylus,Ophiomorus tridactylus,Indian sandfish,Reptilia,species,prey_wild,no,
+rep_Crossobamon_orientalis,Crossobamon orientalis,Sind sand gecko,Reptilia,species,prey_wild,no,
+rep_Cyrtopodion_scabrum,Cyrtopodion scabrum,Keeled rock gecko,Reptilia,species,prey_wild,no,
+rep_Hemidactylus_flaviviridis,Hemidactylus flaviviridis,Yellow-bellied house gecko,Reptilia,species,prey_wild,no,
+rep_Calotes_versicolor,Calotes versicolor,Oriental garden lizard,Reptilia,species,prey_wild,no,
+rep_Echis_carinatus,Echis carinatus,Saw-scaled viper,Reptilia,species,prey_wild,no,
+rep_Lytorhynchus_paradoxus,Lytorhynchus paradoxus,Sind awl-headed snake,Reptilia,species,prey_wild,no,
+rep_Spalerosophis_arenarius,Spalerosophis arenarius,Red-spotted royal snake,Reptilia,species,prey_wild,no,
+bird_Ardeotis,Ardeotis,Great Indian Bustard genus,Aves,genus,prey_wild,no,A. nigriceps in DNP
+bird_Chlamydotis,Chlamydotis,Houbara / Macqueen's bustard,Aves,genus,prey_wild,no,
+bird_Pterocles,Pterocles,Sandgrouse,Aves,genus,prey_wild,no,
+bird_Ortygornis,Ortygornis,Francolin,Aves,genus,prey_wild,no,e.g. grey francolin
+bird_Francolinus,Francolinus,Francolin (legacy genus),Aves,genus,prey_wild,no,
+bird_Coturnix,Coturnix,Quail,Aves,genus,prey_wild,no,
+bird_Columba,Columba,Pigeon,Aves,genus,prey_wild,no,
+bird_Streptopelia,Streptopelia,Dove,Aves,genus,prey_wild,no,
+bird_Corvus,Corvus,Crow,Aves,genus,prey_wild,no,
+bird_Galerida,Galerida,Lark,Aves,genus,prey_wild,no,
+bird_Alauda,Alauda,Skylark,Aves,genus,prey_wild,no,
+bird_Ammomanes,Ammomanes,Desert lark,Aves,genus,prey_wild,no,
+bird_Cursorius,Cursorius,Courser,Aves,genus,prey_wild,no,
+bird_Vanellus,Vanellus,Lapwing,Aves,genus,prey_wild,no,
+bird_Grus,Grus,Crane,Aves,genus,prey_wild,no,Demoiselle etc.
+bird_Anas,Anas,Dabbling duck,Aves,genus,prey_wild,no,
+bird_Tadorna,Tadorna,Shelduck,Aves,genus,prey_wild,no,
+bird_Gyps,Gyps,Gyps vulture,Aves,genus,prey_wild,no,Carrion co-scavenge signal
+bird_Neophron,Neophron,Egyptian vulture,Aves,genus,prey_wild,no,
+bird_Aquila,Aquila,Eagle genus,Aves,genus,host_related,no,Resolution check vs A. rapax
+bird_Buteo,Buteo,Buzzard,Aves,genus,prey_wild,no,
+bird_Falco,Falco,Falcon,Aves,genus,prey_wild,no,
+bird_Athene,Athene,Owl,Aves,genus,prey_wild,no,
+bird_Bubulcus,Bubulcus,Cattle egret,Aves,genus,prey_wild,no,
+bird_Acridotheres,Acridotheres,Myna,Aves,genus,prey_wild,no,
+bird_Passer,Passer,Sparrow,Aves,genus,prey_wild,no,
+bird_Pavo,Pavo,Peafowl,Aves,genus,prey_wild,no,
+bird_Syrmaticus,Syrmaticus,Pheasant-like,Aves,genus,prey_wild,no,If local gamebirds
+bird_Anthus,Anthus,Pipit,Aves,genus,prey_wild,no,
+bird_Saxicola,Saxicola,Chat / stonechat,Aves,genus,prey_wild,no,
+bird_Lanius,Lanius,Shrike,Aves,genus,prey_wild,no,
+bird_Merops,Merops,Bee-eater,Aves,genus,prey_wild,no,
+bird_Upupa,Upupa,Hoopoe,Aves,genus,prey_wild,no,

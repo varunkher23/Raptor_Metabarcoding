@@ -1,0 +1,16 @@
+biopython==1.85
+certifi==2026.7.22
+charset-normalizer==3.4.9
+cutadapt==5.2
+dnaio==1.2.3
+idna==3.18
+numpy==2.0.2
+pandas==2.3.3
+python-dateutil==2.9.0.post0
+pytz==2026.3.post1
+requests==2.32.5
+six==1.17.0
+tqdm==4.70.0
+tzdata==2026.3
+urllib3==2.6.3
+xopen==2.0.2

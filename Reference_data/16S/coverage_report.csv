@@ -1,0 +1,74 @@
+scientific_name,category,n_records,n_refs
+Aquila rapax,host,0,0
+Homo sapiens,contaminant,46,21
+Gazella bennettii,prey_wild,5,4
+Antilope cervicapra,prey_wild,19,17
+Boselaphus tragocamelus,prey_wild,12,10
+Vulpes vulpes,prey_wild,22,22
+Vulpes bengalensis,prey_wild,0,0
+Felis silvestris,prey_wild,27,5
+Herpestes edwardsii,prey_wild,0,0
+Herpestes javanicus,prey_wild,3,0
+Lepus nigricollis,prey_wild,1,1
+Meriones hurrianae,prey_wild,0,0
+Gerbillus gleadowi,prey_wild,0,0
+Gerbillus nanus,prey_wild,2,2
+Tatera indica,prey_wild,4,4
+Millardia gleadowi,prey_wild,0,0
+Hemiechinus collaris,prey_wild,1,1
+Paraechinus micropus,prey_wild,1,0
+Funambulus pennantii,prey_wild,9,7
+Capra hircus,livestock,34,18
+Ovis aries,livestock,39,18
+Bos taurus,livestock,53,37
+Bubalus bubalis,livestock,34,16
+Camelus dromedarius,livestock,23,5
+Equus asinus,livestock,33,15
+Canis lupus familiaris,livestock,37,17
+Gallus gallus,livestock,42,20
+Saara hardwickii,prey_wild,9,9
+Varanus bengalensis,prey_wild,16,15
+Varanus griseus,prey_wild,4,3
+Bufoniceps laungwalaensis,prey_wild,0,0
+Acanthodactylus cantoris,prey_wild,8,8
+Ophiomorus tridactylus,prey_wild,0,0
+Crossobamon orientalis,prey_wild,2,1
+Cyrtopodion scabrum,prey_wild,9,8
+Hemidactylus flaviviridis,prey_wild,8,8
+Calotes versicolor,prey_wild,31,29
+Echis carinatus,prey_wild,23,22
+Lytorhynchus paradoxus,prey_wild,1,1
+Spalerosophis arenarius,prey_wild,2,2
+Ardeotis,prey_wild,3,2
+Chlamydotis,prey_wild,2,0
+Pterocles,prey_wild,5,2
+Ortygornis,prey_wild,0,0
+Francolinus,prey_wild,10,3
+Coturnix,prey_wild,16,6
+Columba,prey_wild,25,11
+Streptopelia,prey_wild,11,4
+Corvus,prey_wild,28,11
+Galerida,prey_wild,8,8
+Alauda,prey_wild,9,5
+Ammomanes,prey_wild,6,6
+Cursorius,prey_wild,1,1
+Vanellus,prey_wild,5,1
+Grus,prey_wild,21,12
+Anas,prey_wild,30,12
+Tadorna,prey_wild,8,2
+Gyps,prey_wild,3,0
+Neophron,prey_wild,3,2
+Aquila,host_related,13,3
+Buteo,prey_wild,26,1
+Falco,prey_wild,15,2
+Athene,prey_wild,4,1
+Bubulcus,prey_wild,5,1
+Acridotheres,prey_wild,10,7
+Passer,prey_wild,21,10
+Pavo,prey_wild,4,2
+Syrmaticus,prey_wild,12,6
+Anthus,prey_wild,23,6
+Saxicola,prey_wild,12,4
+Lanius,prey_wild,19,9
+Merops,prey_wild,3,0
+Upupa,prey_wild,7,2

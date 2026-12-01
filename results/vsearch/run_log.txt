@@ -1,0 +1,138 @@
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/makeblastdb -in /Users/varunkher/Desktop/Work/Metabarcoding/Reference_data/12sV5/reference_12SVmod.fasta -dbtype nucl -out /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/ref_db
+
+
+Building a new DB, current time: 08/05/2026 00:04:23
+New DB name:   /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/ref_db
+New DB title:  /Users/varunkher/Desktop/Work/Metabarcoding/Reference_data/12sV5/reference_12SVmod.fasta
+Sequence type: Nucleotide
+Keep MBits: T
+Maximum file size: 3000000000B
+Adding sequences from FASTA; added 233 sequences in 0.00233388 seconds.
+
+
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --derep_fulllength /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R6_filtered.fasta --output /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R6_derep.fasta --sizeout --relabel R6_
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Dereplicating file /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R6_filtered.fasta 100%
+6018278 nt in 59064 seqs, min 80, max 120, avg 102
+Sorting 100%
+11107 unique sequences, avg cluster 5.3, median 1, max 1633
+Writing FASTA output file 100%
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --cluster_size /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R6_derep.fasta --id 0.97 --centroids /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R6_otus.fasta --uc /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R6_otus.uc --sizein --sizeout
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Reading file /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R6_derep.fasta 100%
+1135953 nt in 11107 seqs, min 80, max 120, avg 102
+Masking 100%
+Sorting by abundance 100%
+Counting k-mers 100%
+Clustering 100%
+Sorting clusters 100%
+Writing clusters 100%
+Clusters: 284 Size min 1, max 21852, avg 39.1
+Singletons: 84, 0.8% of seqs, 29.6% of clusters
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/blastn -query /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R6_otus.fasta -db /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/ref_db -out /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R6_blast.tsv -outfmt 6 qseqid sseqid pident length qlen slen bitscore -max_target_seqs 3 -evalue 1e-5 -task blastn-short -num_threads 4
+Warning: [blastn] Examining 5 or more matches is recommended
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --derep_fulllength /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R10_filtered.fasta --output /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R10_derep.fasta --sizeout --relabel R10_
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Dereplicating file /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R10_filtered.fasta 100%
+12257484 nt in 119862 seqs, min 80, max 120, avg 102
+Sorting 100%
+17886 unique sequences, avg cluster 6.7, median 1, max 3662
+Writing FASTA output file 100%
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --cluster_size /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R10_derep.fasta --id 0.97 --centroids /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R10_otus.fasta --uc /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R10_otus.uc --sizein --sizeout
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Reading file /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R10_derep.fasta 100%
+1833534 nt in 17886 seqs, min 80, max 120, avg 103
+Masking 100%
+Sorting by abundance 100%
+Counting k-mers 100%
+Clustering 100%
+Sorting clusters 100%
+Writing clusters 100%
+Clusters: 451 Size min 1, max 46964, avg 39.7
+Singletons: 173, 1.0% of seqs, 38.4% of clusters
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/blastn -query /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R10_otus.fasta -db /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/ref_db -out /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R10_blast.tsv -outfmt 6 qseqid sseqid pident length qlen slen bitscore -max_target_seqs 3 -evalue 1e-5 -task blastn-short -num_threads 4
+Warning: [blastn] Examining 5 or more matches is recommended
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --derep_fulllength /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R32_filtered.fasta --output /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R32_derep.fasta --sizeout --relabel R32_
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Dereplicating file /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R32_filtered.fasta 100%
+6479833 nt in 63163 seqs, min 80, max 120, avg 103
+Sorting 100%
+9480 unique sequences, avg cluster 6.7, median 1, max 2349
+Writing FASTA output file 100%
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --cluster_size /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R32_derep.fasta --id 0.97 --centroids /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R32_otus.fasta --uc /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R32_otus.uc --sizein --sizeout
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Reading file /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R32_derep.fasta 100%
+971878 nt in 9480 seqs, min 80, max 120, avg 103
+Masking 100%
+Sorting by abundance 100%
+Counting k-mers 100%
+Clustering 100%
+Sorting clusters 100%
+Writing clusters 100%
+Clusters: 220 Size min 1, max 28304, avg 43.1
+Singletons: 85, 0.9% of seqs, 38.6% of clusters
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/blastn -query /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R32_otus.fasta -db /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/ref_db -out /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R32_blast.tsv -outfmt 6 qseqid sseqid pident length qlen slen bitscore -max_target_seqs 3 -evalue 1e-5 -task blastn-short -num_threads 4
+Warning: [blastn] Examining 5 or more matches is recommended
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --derep_fulllength /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R39_filtered.fasta --output /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R39_derep.fasta --sizeout --relabel R39_
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Dereplicating file /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R39_filtered.fasta 100%
+11463355 nt in 112581 seqs, min 80, max 120, avg 102
+Sorting 100%
+12114 unique sequences, avg cluster 9.3, median 1, max 4349
+Writing FASTA output file 100%
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --cluster_size /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R39_derep.fasta --id 0.97 --centroids /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R39_otus.fasta --uc /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R39_otus.uc --sizein --sizeout
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Reading file /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R39_derep.fasta 100%
+1236248 nt in 12114 seqs, min 80, max 120, avg 102
+Masking 100%
+Sorting by abundance 100%
+Counting k-mers 100%
+Clustering 100%
+Sorting clusters 100%
+Writing clusters 100%
+Clusters: 349 Size min 1, max 50034, avg 34.7
+Singletons: 156, 1.3% of seqs, 44.7% of clusters
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/blastn -query /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R39_otus.fasta -db /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/ref_db -out /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R39_blast.tsv -outfmt 6 qseqid sseqid pident length qlen slen bitscore -max_target_seqs 3 -evalue 1e-5 -task blastn-short -num_threads 4
+Warning: [blastn] Examining 5 or more matches is recommended
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --derep_fulllength /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R49_filtered.fasta --output /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R49_derep.fasta --sizeout --relabel R49_
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Dereplicating file /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R49_filtered.fasta 100%
+5299338 nt in 51030 seqs, min 80, max 120, avg 104
+Sorting 100%
+7860 unique sequences, avg cluster 6.5, median 1, max 1168
+Writing FASTA output file 100%
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --cluster_size /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R49_derep.fasta --id 0.97 --centroids /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R49_otus.fasta --uc /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R49_otus.uc --sizein --sizeout
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Reading file /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R49_derep.fasta 100%
+816836 nt in 7860 seqs, min 80, max 120, avg 104
+Masking 100%
+Sorting by abundance 100%
+Counting k-mers 100%
+Clustering 100%
+Sorting clusters 100%
+Writing clusters 100%
+Clusters: 438 Size min 1, max 13251, avg 17.9
+Singletons: 259, 3.3% of seqs, 59.1% of clusters
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/blastn -query /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R49_otus.fasta -db /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/ref_db -out /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch/R49_blast.tsv -outfmt 6 qseqid sseqid pident length qlen slen bitscore -max_target_seqs 3 -evalue 1e-5 -task blastn-short -num_threads 4
+Warning: [blastn] Examining 5 or more matches is recommended
+VSEARCH pipeline done: /Users/varunkher/Desktop/Work/Metabarcoding/results/vsearch

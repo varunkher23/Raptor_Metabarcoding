@@ -1,0 +1,786 @@
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --derep_fulllength /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R6_filtered.fasta --output /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R6/derep.fasta --sizeout --relabel seq --minuniquesize 1
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Dereplicating file /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R6_filtered.fasta 100%
+6018278 nt in 59064 seqs, min 80, max 120, avg 102
+Sorting 100%
+11107 unique sequences, avg cluster 5.3, median 1, max 1633
+Writing FASTA output file 100%
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/obiuniq /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R6/for_obi.fasta
+time="2026-08-05T00:03:35+05:30" level=info msg="Number of workers set 10"
+time="2026-08-05T00:03:35+05:30" level=info msg="Found 1 files to process"
+time="2026-08-05T00:03:35+05:30" level=info msg="/Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R6/for_obi.fasta mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="Running dereplication on disk with 100 chunks"
+time="2026-08-05T00:03:35+05:30" level=info msg="Keep sigletons in the output"
+time="2026-08-05T00:03:35+05:30" level=info msg="Starting data splitting"
+time="2026-08-05T00:03:35+05:30" level=info msg="Data splitted over 100 batches"
+time="2026-08-05T00:03:35+05:30" level=info msg="End of the data splitting"
+time="2026-08-05T00:03:35+05:30" level=info msg="On output use JSON headers"
+time="2026-08-05T00:03:35+05:30" level=info msg="Output is done on stdout"
+time="2026-08-05T00:03:35+05:30" level=info msg="Data is writen to stdout"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_0.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_1.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_10.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_11.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_12.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_13.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_14.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_15.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_16.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_17.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_18.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_19.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_2.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_20.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_21.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_22.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_23.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_24.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_25.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_26.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_27.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_28.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_29.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_3.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_30.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_31.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_32.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_33.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_34.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_35.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_36.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_37.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_38.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_39.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_4.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_40.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_41.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_42.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_43.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_44.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_45.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_46.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_47.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_48.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_49.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_5.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_50.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_51.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_52.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_53.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_54.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_55.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_56.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_57.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_58.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_59.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_6.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_60.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_61.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_62.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_63.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_64.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_65.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_66.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_67.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_68.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_69.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_7.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_70.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_71.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_72.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_73.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_74.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_75.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_76.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_77.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_78.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_79.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_8.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_80.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_81.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_82.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_83.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_84.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_85.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_86.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_87.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_88.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_89.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_9.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_90.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_91.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_92.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_93.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_94.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_95.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_96.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_97.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_98.fastx mime type: text/fasta"
+time="2026-08-05T00:03:35+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1272678792/chunk_99.fastx mime type: text/fasta"
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/obiclean -s -r 0.05 -d 1 /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R6/uniq.fasta
+ERROR: Missing argument for option 's'!
+If passing arguments that start with '-' use --option=-argument
+
+SYNOPSIS:
+    obiclean [--batch-size <int>] [--compress|-Z] [--csv] [--debug]
+             [--detect-chimera] [--distance|-d <int>] [--ecopcr] [--embl]
+             [--fasta] [--fasta-output] [--fastq] [--fastq-output] [--genbank]
+             [--head|-H] [--help|-h|-?] [--input-OBI-header]
+             [--input-json-header] [--json-output] [--max-cpu <int>]
+             [--min-eval-rate <int>] [--min-sample-count <int>] [--no-order]
+             [--no-progressbar] [--out|-o <FILENAME>] [--output-OBI-header|-O]
+             [--output-json-header] [--pprof] [--pprof-goroutine <int>]
+             [--pprof-mutex <int>] [--ratio|-r <float64>] [--sample|-s <string>]
+             [--save-graph <string>] [--save-ratio <string>] [--silent-warning]
+             [--skip-empty] [--solexa] [--u-to-t] [--version] [<args>]
+
+obiclean fallback for R6: Command '['/Users/varunkher/Desktop/Work/Metabarcoding/bin/obiclean', '-s', '-r', '0.05', '-d', '1', '/Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R6/uniq.fasta']' returned non-zero exit status 1.
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --fastx_filter /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R6/derep.fasta --fastq_minlen 80 --fastq_maxlen 120 --fastaout /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R6/length.fasta
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Reading input file 100%
+11107 sequences kept (of which 0 truncated), 0 sequences discarded.
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --usearch_global /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R6/length.fasta --db /Users/varunkher/Desktop/Work/Metabarcoding/Reference_data/12sV5/reference_12SVmod.fasta --id 0.95 --blast6out /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R6/hits.tsv --maxaccepts 1 --threads 4 --strand both
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Reading file /Users/varunkher/Desktop/Work/Metabarcoding/Reference_data/12sV5/reference_12SVmod.fasta 100%
+27629 nt in 231 seqs, min 55, max 200, avg 120
+minseqlength 32: 2 sequences discarded.
+Masking 100%
+Counting k-mers 100%
+Creating k-mer index 100%
+Searching 100%
+Matching unique query sequences: 9592 of 11107 (86.36%)
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --derep_fulllength /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R10_filtered.fasta --output /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R10/derep.fasta --sizeout --relabel seq --minuniquesize 1
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Dereplicating file /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R10_filtered.fasta 100%
+12257484 nt in 119862 seqs, min 80, max 120, avg 102
+Sorting 100%
+17886 unique sequences, avg cluster 6.7, median 1, max 3662
+Writing FASTA output file 100%
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/obiuniq /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R10/for_obi.fasta
+time="2026-08-05T00:03:43+05:30" level=info msg="Number of workers set 10"
+time="2026-08-05T00:03:43+05:30" level=info msg="Found 1 files to process"
+time="2026-08-05T00:03:43+05:30" level=info msg="/Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R10/for_obi.fasta mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="Running dereplication on disk with 100 chunks"
+time="2026-08-05T00:03:43+05:30" level=info msg="Keep sigletons in the output"
+time="2026-08-05T00:03:43+05:30" level=info msg="Starting data splitting"
+time="2026-08-05T00:03:43+05:30" level=info msg="Data splitted over 100 batches"
+time="2026-08-05T00:03:43+05:30" level=info msg="End of the data splitting"
+time="2026-08-05T00:03:43+05:30" level=info msg="On output use JSON headers"
+time="2026-08-05T00:03:43+05:30" level=info msg="Output is done on stdout"
+time="2026-08-05T00:03:43+05:30" level=info msg="Data is writen to stdout"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_0.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_1.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_10.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_11.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_12.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_13.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_14.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_15.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_16.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_17.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_18.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_19.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_2.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_20.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_21.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_22.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_23.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_24.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_25.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_26.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_27.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_28.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_29.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_3.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_30.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_31.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_32.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_33.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_34.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_35.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_36.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_37.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_38.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_39.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_4.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_40.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_41.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_42.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_43.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_44.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_45.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_46.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_47.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_48.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_49.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_5.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_50.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_51.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_52.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_53.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_54.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_55.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_56.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_57.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_58.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_59.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_6.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_60.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_61.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_62.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_63.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_64.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_65.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_66.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_67.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_68.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_69.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_7.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_70.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_71.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_72.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_73.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_74.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_75.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_76.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_77.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_78.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_79.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_8.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_80.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_81.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_82.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_83.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_84.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_85.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_86.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_87.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_88.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_89.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_9.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_90.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_91.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_92.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_93.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_94.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_95.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_96.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_97.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_98.fastx mime type: text/fasta"
+time="2026-08-05T00:03:43+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_1565662049/chunk_99.fastx mime type: text/fasta"
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/obiclean -s -r 0.05 -d 1 /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R10/uniq.fasta
+ERROR: Missing argument for option 's'!
+If passing arguments that start with '-' use --option=-argument
+
+SYNOPSIS:
+    obiclean [--batch-size <int>] [--compress|-Z] [--csv] [--debug]
+             [--detect-chimera] [--distance|-d <int>] [--ecopcr] [--embl]
+             [--fasta] [--fasta-output] [--fastq] [--fastq-output] [--genbank]
+             [--head|-H] [--help|-h|-?] [--input-OBI-header]
+             [--input-json-header] [--json-output] [--max-cpu <int>]
+             [--min-eval-rate <int>] [--min-sample-count <int>] [--no-order]
+             [--no-progressbar] [--out|-o <FILENAME>] [--output-OBI-header|-O]
+             [--output-json-header] [--pprof] [--pprof-goroutine <int>]
+             [--pprof-mutex <int>] [--ratio|-r <float64>] [--sample|-s <string>]
+             [--save-graph <string>] [--save-ratio <string>] [--silent-warning]
+             [--skip-empty] [--solexa] [--u-to-t] [--version] [<args>]
+
+obiclean fallback for R10: Command '['/Users/varunkher/Desktop/Work/Metabarcoding/bin/obiclean', '-s', '-r', '0.05', '-d', '1', '/Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R10/uniq.fasta']' returned non-zero exit status 1.
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --fastx_filter /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R10/derep.fasta --fastq_minlen 80 --fastq_maxlen 120 --fastaout /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R10/length.fasta
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Reading input file 100%
+17886 sequences kept (of which 0 truncated), 0 sequences discarded.
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --usearch_global /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R10/length.fasta --db /Users/varunkher/Desktop/Work/Metabarcoding/Reference_data/12sV5/reference_12SVmod.fasta --id 0.95 --blast6out /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R10/hits.tsv --maxaccepts 1 --threads 4 --strand both
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Reading file /Users/varunkher/Desktop/Work/Metabarcoding/Reference_data/12sV5/reference_12SVmod.fasta 100%
+27629 nt in 231 seqs, min 55, max 200, avg 120
+minseqlength 32: 2 sequences discarded.
+Masking 100%
+Counting k-mers 100%
+Creating k-mer index 100%
+Searching 100%
+Matching unique query sequences: 15750 of 17886 (88.06%)
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --derep_fulllength /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R32_filtered.fasta --output /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R32/derep.fasta --sizeout --relabel seq --minuniquesize 1
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Dereplicating file /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R32_filtered.fasta 100%
+6479833 nt in 63163 seqs, min 80, max 120, avg 103
+Sorting 100%
+9480 unique sequences, avg cluster 6.7, median 1, max 2349
+Writing FASTA output file 100%
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/obiuniq /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R32/for_obi.fasta
+time="2026-08-05T00:04:00+05:30" level=info msg="Number of workers set 10"
+time="2026-08-05T00:04:00+05:30" level=info msg="Found 1 files to process"
+time="2026-08-05T00:04:00+05:30" level=info msg="/Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R32/for_obi.fasta mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="Running dereplication on disk with 100 chunks"
+time="2026-08-05T00:04:00+05:30" level=info msg="Keep sigletons in the output"
+time="2026-08-05T00:04:00+05:30" level=info msg="Starting data splitting"
+time="2026-08-05T00:04:00+05:30" level=info msg="Data splitted over 100 batches"
+time="2026-08-05T00:04:00+05:30" level=info msg="End of the data splitting"
+time="2026-08-05T00:04:00+05:30" level=info msg="On output use JSON headers"
+time="2026-08-05T00:04:00+05:30" level=info msg="Output is done on stdout"
+time="2026-08-05T00:04:00+05:30" level=info msg="Data is writen to stdout"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_0.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_1.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_10.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_11.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_12.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_13.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_14.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_15.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_16.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_17.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_18.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_19.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_2.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_20.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_21.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_22.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_23.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_24.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_25.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_26.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_27.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_28.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_29.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_3.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_30.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_31.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_32.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_33.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_34.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_35.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_36.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_37.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_38.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_39.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_4.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_40.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_41.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_42.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_43.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_44.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_45.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_46.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_47.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_48.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_49.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_5.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_50.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_51.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_52.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_53.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_54.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_55.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_56.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_57.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_58.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_59.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_6.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_60.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_61.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_62.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_63.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_64.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_65.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_66.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_67.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_68.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_69.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_7.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_70.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_71.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_72.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_73.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_74.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_75.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_76.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_77.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_78.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_79.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_8.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_80.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_81.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_82.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_83.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_84.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_85.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_86.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_87.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_88.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_89.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_9.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_90.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_91.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_92.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_93.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_94.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_95.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_96.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_97.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_98.fastx mime type: text/fasta"
+time="2026-08-05T00:04:00+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_524158639/chunk_99.fastx mime type: text/fasta"
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/obiclean -s -r 0.05 -d 1 /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R32/uniq.fasta
+ERROR: Missing argument for option 's'!
+If passing arguments that start with '-' use --option=-argument
+
+SYNOPSIS:
+    obiclean [--batch-size <int>] [--compress|-Z] [--csv] [--debug]
+             [--detect-chimera] [--distance|-d <int>] [--ecopcr] [--embl]
+             [--fasta] [--fasta-output] [--fastq] [--fastq-output] [--genbank]
+             [--head|-H] [--help|-h|-?] [--input-OBI-header]
+             [--input-json-header] [--json-output] [--max-cpu <int>]
+             [--min-eval-rate <int>] [--min-sample-count <int>] [--no-order]
+             [--no-progressbar] [--out|-o <FILENAME>] [--output-OBI-header|-O]
+             [--output-json-header] [--pprof] [--pprof-goroutine <int>]
+             [--pprof-mutex <int>] [--ratio|-r <float64>] [--sample|-s <string>]
+             [--save-graph <string>] [--save-ratio <string>] [--silent-warning]
+             [--skip-empty] [--solexa] [--u-to-t] [--version] [<args>]
+
+obiclean fallback for R32: Command '['/Users/varunkher/Desktop/Work/Metabarcoding/bin/obiclean', '-s', '-r', '0.05', '-d', '1', '/Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R32/uniq.fasta']' returned non-zero exit status 1.
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --fastx_filter /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R32/derep.fasta --fastq_minlen 80 --fastq_maxlen 120 --fastaout /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R32/length.fasta
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Reading input file 100%
+9480 sequences kept (of which 0 truncated), 0 sequences discarded.
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --usearch_global /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R32/length.fasta --db /Users/varunkher/Desktop/Work/Metabarcoding/Reference_data/12sV5/reference_12SVmod.fasta --id 0.95 --blast6out /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R32/hits.tsv --maxaccepts 1 --threads 4 --strand both
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Reading file /Users/varunkher/Desktop/Work/Metabarcoding/Reference_data/12sV5/reference_12SVmod.fasta 100%
+27629 nt in 231 seqs, min 55, max 200, avg 120
+minseqlength 32: 2 sequences discarded.
+Masking 100%
+Counting k-mers 100%
+Creating k-mer index 100%
+Searching 100%
+Matching unique query sequences: 8920 of 9480 (94.09%)
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --derep_fulllength /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R39_filtered.fasta --output /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R39/derep.fasta --sizeout --relabel seq --minuniquesize 1
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Dereplicating file /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R39_filtered.fasta 100%
+11463355 nt in 112581 seqs, min 80, max 120, avg 102
+Sorting 100%
+12114 unique sequences, avg cluster 9.3, median 1, max 4349
+Writing FASTA output file 100%
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/obiuniq /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R39/for_obi.fasta
+time="2026-08-05T00:04:04+05:30" level=info msg="Number of workers set 10"
+time="2026-08-05T00:04:04+05:30" level=info msg="Found 1 files to process"
+time="2026-08-05T00:04:04+05:30" level=info msg="/Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R39/for_obi.fasta mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="Running dereplication on disk with 100 chunks"
+time="2026-08-05T00:04:04+05:30" level=info msg="Keep sigletons in the output"
+time="2026-08-05T00:04:04+05:30" level=info msg="Starting data splitting"
+time="2026-08-05T00:04:04+05:30" level=info msg="Data splitted over 100 batches"
+time="2026-08-05T00:04:04+05:30" level=info msg="End of the data splitting"
+time="2026-08-05T00:04:04+05:30" level=info msg="On output use JSON headers"
+time="2026-08-05T00:04:04+05:30" level=info msg="Output is done on stdout"
+time="2026-08-05T00:04:04+05:30" level=info msg="Data is writen to stdout"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_0.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_1.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_10.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_11.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_12.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_13.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_14.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_15.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_16.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_17.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_18.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_19.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_2.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_20.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_21.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_22.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_23.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_24.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_25.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_26.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_27.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_28.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_29.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_3.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_30.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_31.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_32.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_33.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_34.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_35.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_36.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_37.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_38.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_39.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_4.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_40.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_41.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_42.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_43.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_44.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_45.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_46.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_47.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_48.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_49.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_5.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_50.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_51.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_52.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_53.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_54.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_55.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_56.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_57.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_58.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_59.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_6.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_60.fastx mime type: text/fasta"
+time="2026-08-05T00:04:04+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_61.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_62.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_63.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_64.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_65.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_66.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_67.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_68.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_69.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_7.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_70.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_71.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_72.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_73.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_74.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_75.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_76.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_77.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_78.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_79.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_8.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_80.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_81.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_82.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_83.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_84.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_85.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_86.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_87.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_88.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_89.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_9.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_90.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_91.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_92.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_93.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_94.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_95.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_96.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_97.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_98.fastx mime type: text/fasta"
+time="2026-08-05T00:04:05+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_4164422061/chunk_99.fastx mime type: text/fasta"
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/obiclean -s -r 0.05 -d 1 /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R39/uniq.fasta
+ERROR: Missing argument for option 's'!
+If passing arguments that start with '-' use --option=-argument
+
+SYNOPSIS:
+    obiclean [--batch-size <int>] [--compress|-Z] [--csv] [--debug]
+             [--detect-chimera] [--distance|-d <int>] [--ecopcr] [--embl]
+             [--fasta] [--fasta-output] [--fastq] [--fastq-output] [--genbank]
+             [--head|-H] [--help|-h|-?] [--input-OBI-header]
+             [--input-json-header] [--json-output] [--max-cpu <int>]
+             [--min-eval-rate <int>] [--min-sample-count <int>] [--no-order]
+             [--no-progressbar] [--out|-o <FILENAME>] [--output-OBI-header|-O]
+             [--output-json-header] [--pprof] [--pprof-goroutine <int>]
+             [--pprof-mutex <int>] [--ratio|-r <float64>] [--sample|-s <string>]
+             [--save-graph <string>] [--save-ratio <string>] [--silent-warning]
+             [--skip-empty] [--solexa] [--u-to-t] [--version] [<args>]
+
+obiclean fallback for R39: Command '['/Users/varunkher/Desktop/Work/Metabarcoding/bin/obiclean', '-s', '-r', '0.05', '-d', '1', '/Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R39/uniq.fasta']' returned non-zero exit status 1.
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --fastx_filter /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R39/derep.fasta --fastq_minlen 80 --fastq_maxlen 120 --fastaout /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R39/length.fasta
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Reading input file 100%
+12114 sequences kept (of which 0 truncated), 0 sequences discarded.
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --usearch_global /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R39/length.fasta --db /Users/varunkher/Desktop/Work/Metabarcoding/Reference_data/12sV5/reference_12SVmod.fasta --id 0.95 --blast6out /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R39/hits.tsv --maxaccepts 1 --threads 4 --strand both
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Reading file /Users/varunkher/Desktop/Work/Metabarcoding/Reference_data/12sV5/reference_12SVmod.fasta 100%
+27629 nt in 231 seqs, min 55, max 200, avg 120
+minseqlength 32: 2 sequences discarded.
+Masking 100%
+Counting k-mers 100%
+Creating k-mer index 100%
+Searching 100%
+Matching unique query sequences: 10572 of 12114 (87.27%)
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --derep_fulllength /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R49_filtered.fasta --output /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R49/derep.fasta --sizeout --relabel seq --minuniquesize 1
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Dereplicating file /Users/varunkher/Desktop/Work/Metabarcoding/results/preprocess/R49_filtered.fasta 100%
+5299338 nt in 51030 seqs, min 80, max 120, avg 104
+Sorting 100%
+7860 unique sequences, avg cluster 6.5, median 1, max 1168
+Writing FASTA output file 100%
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/obiuniq /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R49/for_obi.fasta
+time="2026-08-05T00:04:13+05:30" level=info msg="Number of workers set 10"
+time="2026-08-05T00:04:13+05:30" level=info msg="Found 1 files to process"
+time="2026-08-05T00:04:13+05:30" level=info msg="/Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R49/for_obi.fasta mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="Running dereplication on disk with 100 chunks"
+time="2026-08-05T00:04:13+05:30" level=info msg="Keep sigletons in the output"
+time="2026-08-05T00:04:13+05:30" level=info msg="Starting data splitting"
+time="2026-08-05T00:04:13+05:30" level=info msg="Data splitted over 100 batches"
+time="2026-08-05T00:04:13+05:30" level=info msg="End of the data splitting"
+time="2026-08-05T00:04:13+05:30" level=info msg="On output use JSON headers"
+time="2026-08-05T00:04:13+05:30" level=info msg="Output is done on stdout"
+time="2026-08-05T00:04:13+05:30" level=info msg="Data is writen to stdout"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_0.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_1.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_10.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_11.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_12.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_13.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_14.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_15.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_16.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_17.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_18.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_19.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_2.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_20.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_21.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_22.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_23.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_24.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_25.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_26.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_27.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_28.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_29.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_3.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_30.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_31.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_32.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_33.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_34.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_35.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_36.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_37.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_38.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_39.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_4.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_40.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_41.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_42.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_43.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_44.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_45.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_46.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_47.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_48.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_49.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_5.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_50.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_51.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_52.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_53.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_54.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_55.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_56.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_57.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_58.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_59.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_6.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_60.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_61.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_62.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_63.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_64.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_65.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_66.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_67.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_68.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_69.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_7.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_70.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_71.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_72.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_73.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_74.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_75.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_76.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_77.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_78.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_79.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_8.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_80.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_81.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_82.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_83.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_84.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_85.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_86.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_87.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_88.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_89.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_9.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_90.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_91.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_92.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_93.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_94.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_95.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_96.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_97.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_98.fastx mime type: text/fasta"
+time="2026-08-05T00:04:13+05:30" level=info msg="/var/folders/61/_0rk6p7s1075tqns_rzmp1hh0000gn/T/obiseq_chunks_672867641/chunk_99.fastx mime type: text/fasta"
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/obiclean -s -r 0.05 -d 1 /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R49/uniq.fasta
+ERROR: Missing argument for option 's'!
+If passing arguments that start with '-' use --option=-argument
+
+SYNOPSIS:
+    obiclean [--batch-size <int>] [--compress|-Z] [--csv] [--debug]
+             [--detect-chimera] [--distance|-d <int>] [--ecopcr] [--embl]
+             [--fasta] [--fasta-output] [--fastq] [--fastq-output] [--genbank]
+             [--head|-H] [--help|-h|-?] [--input-OBI-header]
+             [--input-json-header] [--json-output] [--max-cpu <int>]
+             [--min-eval-rate <int>] [--min-sample-count <int>] [--no-order]
+             [--no-progressbar] [--out|-o <FILENAME>] [--output-OBI-header|-O]
+             [--output-json-header] [--pprof] [--pprof-goroutine <int>]
+             [--pprof-mutex <int>] [--ratio|-r <float64>] [--sample|-s <string>]
+             [--save-graph <string>] [--save-ratio <string>] [--silent-warning]
+             [--skip-empty] [--solexa] [--u-to-t] [--version] [<args>]
+
+obiclean fallback for R49: Command '['/Users/varunkher/Desktop/Work/Metabarcoding/bin/obiclean', '-s', '-r', '0.05', '-d', '1', '/Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R49/uniq.fasta']' returned non-zero exit status 1.
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --fastx_filter /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R49/derep.fasta --fastq_minlen 80 --fastq_maxlen 120 --fastaout /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R49/length.fasta
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Reading input file 100%
+7860 sequences kept (of which 0 truncated), 0 sequences discarded.
+> /Users/varunkher/Desktop/Work/Metabarcoding/bin/vsearch --usearch_global /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R49/length.fasta --db /Users/varunkher/Desktop/Work/Metabarcoding/Reference_data/12sV5/reference_12SVmod.fasta --id 0.95 --blast6out /Users/varunkher/Desktop/Work/Metabarcoding/results/obitools/R49/hits.tsv --maxaccepts 1 --threads 4 --strand both
+vsearch v2.30.4_macos_aarch64, 16.0GB RAM, 10 cores
+https://github.com/torognes/vsearch
+
+Reading file /Users/varunkher/Desktop/Work/Metabarcoding/Reference_data/12sV5/reference_12SVmod.fasta 100%
+27629 nt in 231 seqs, min 55, max 200, avg 120
+minseqlength 32: 2 sequences discarded.
+Masking 100%
+Counting k-mers 100%
+Creating k-mer index 100%
+Searching 100%
+Matching unique query sequences: 6327 of 7860 (80.50%)
+OBITools pipeline done

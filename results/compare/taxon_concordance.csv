@@ -1,0 +1,17 @@
+taxon,in_obitools,in_vsearch,concordant
+Bos,True,True,True
+Bos taurus,True,True,True
+Boselaphus,True,True,True
+Boselaphus tragocamelus,True,True,True
+Bubalus,False,True,False
+Canis,True,False,False
+Canis lupus familiaris,True,True,True
+Capra,True,True,True
+Capra hircus,True,True,True
+Equus,False,True,False
+Gazella bennettii,True,True,True
+Ovis,True,True,True
+Ovis aries,True,True,True
+Rodentia,False,True,False
+Vulpes,True,True,True
+Vulpes vulpes,True,True,True

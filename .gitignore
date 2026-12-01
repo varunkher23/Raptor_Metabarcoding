@@ -1,0 +1,45 @@
+# Local Python / tools (recreate from requirements + install docs)
+env/
+bin/
+
+# OS / editor / R
+.DS_Store
+.Rhistory
+__pycache__/
+*.pyc
+*.log
+
+# Obsidian workspace junk (keep notes content)
+notes/.obsidian/workspace*
+notes/.obsidian/cache
+notes/.Rhistory
+
+# Raw sequencing (large FASTQ/FQ)
+Sequencing_data/
+
+# Downloaded / rebuilt reference sequence dumps (keep curated lists + final DBs)
+Reference_data/.cache/
+Reference_data/12sV5/ncbi/
+Reference_data/12sV5/embl/
+Reference_data/12sV5/ddbj/
+Reference_data/12sV5/bold/
+Reference_data/12sV5/merged/
+Reference_data/16S/ncbi/
+Reference_data/16S/embl/
+Reference_data/16S/ddbj/
+Reference_data/16S/bold/
+Reference_data/16S/merged/
+
+# Intermediate pipeline outputs (large)
+results/preprocess/
+results/mgi_16s/
+results/obitools/*/
+results/vsearch/*_derep.fasta
+results/vsearch/*_otus.fasta
+results/vsearch/*_otus.uc
+results/vsearch/*_blast.tsv
+results/vsearch/ref_db.*
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz

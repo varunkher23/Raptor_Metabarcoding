@@ -1,0 +1,374 @@
+taxon	source	record_id	length
+Homo sapiens	embl	embl|AB129179|Homo_sapiens	234
+Homo sapiens	embl	embl|AB133778|Homo_sapiens	269
+Homo sapiens	embl	embl|AB133809|Homo_sapiens	323
+Homo sapiens	embl	embl|AB133816|Homo_sapiens	334
+Homo sapiens	embl	embl|AB133877|Homo_sapiens	297
+Homo sapiens	embl	embl|AB133921|Homo_sapiens	314
+Homo sapiens	embl	embl|AB133964|Homo_sapiens	296
+Homo sapiens	embl	embl|AB137287|Homo_sapiens	376
+Homo sapiens	embl	embl|AB137324|Homo_sapiens	459
+Homo sapiens	embl	embl|AB137331|Homo_sapiens	446
+Homo sapiens	embl	embl|AB137334|Homo_sapiens	413
+Homo sapiens	embl	embl|AB137993|Homo_sapiens	338
+Homo sapiens	embl	embl|AB141824|Homo_sapiens	477
+Homo sapiens	embl	embl|AB141848|Homo_sapiens	327
+Homo sapiens	embl	embl|AB141895|Homo_sapiens	477
+Homo sapiens	embl	embl|AB141906|Homo_sapiens	449
+Homo sapiens	embl	embl|AB141912|Homo_sapiens	288
+Homo sapiens	embl	embl|AB141933|Homo_sapiens	263
+Homo sapiens	embl	embl|AB141945|Homo_sapiens	243
+Homo sapiens	embl	embl|AB141974|Homo_sapiens	304
+Gazella bennettii	embl	embl|EF133853|Gazella_bennettii	386
+Antilope cervicapra	embl	embl|U87008|Antilope_cervicapra	241
+Antilope cervicapra	embl	embl|DQ275668|Antilope_cervicapra	440
+Antilope cervicapra	embl	embl|JX647800|Antilope_cervicapra	994
+Antilope cervicapra	embl	embl|EU521721|Antilope_cervicapra	375
+Boselaphus tragocamelus	embl	embl|M86494|Boselaphus_tragocamelus	2685
+Boselaphus tragocamelus	embl	embl|U86963|Boselaphus_tragocamelus	241
+Vulpes vulpes	embl	embl|KM224236|Vulpes_vulpes	310
+Vulpes vulpes	embl	embl|KM224237|Vulpes_vulpes	212
+Vulpes vulpes	embl	embl|LC424764|Vulpes_vulpes	216
+Vulpes vulpes	embl	embl|Y08508|Vulpes_vulpes	957
+Vulpes vulpes	embl	embl|LC424769|Vulpes_vulpes	169
+Vulpes vulpes	embl	embl|KF781339|Vulpes_vulpes	434
+Vulpes vulpes	embl	embl|KM224238|Vulpes_vulpes	270
+Vulpes vulpes	embl	embl|KM224239|Vulpes_vulpes	319
+Vulpes vulpes	bold	bold|LEBA013-19|Vulpes_vulpes	186
+Felis silvestris	embl	embl|KX002031|Felis_silvestris	392
+Felis silvestris	embl	embl|KX002032|Felis_silvestris	392
+Felis silvestris	embl	embl|KJ192507|Felis_silvestris	391
+Felis silvestris	bold	bold|LEBA005-19|Felis_silvestris	188
+Gerbillus nanus	embl	embl|AJ851244|Gerbillus_nanus	957
+Tatera indica	embl	embl|AJ430553|Tatera_indica	960
+Funambulus pennantii	embl	embl|FJ861254|Funambulus_pennantii	773
+Funambulus pennantii	embl	embl|KM222432|Funambulus_pennantii	416
+Funambulus pennantii	embl	embl|AY227524|Funambulus_pennantii	819
+Funambulus pennantii	embl	embl|KM222431|Funambulus_pennantii	424
+Funambulus pennantii	embl	embl|KP144795|Funambulus_pennantii	394
+Funambulus pennantii	embl	embl|KM222430|Funambulus_pennantii	402
+Funambulus pennantii	embl	embl|KM198328|Funambulus_pennantii	425
+Funambulus pennantii	embl	embl|KP144796|Funambulus_pennantii	388
+Funambulus pennantii	embl	embl|KP973554|Funambulus_pennantii	402
+Capra hircus	embl	embl|HQ996547|Capra_hircus	412
+Capra hircus	embl	embl|EU851902|Capra_hircus	438
+Capra hircus	embl	embl|HQ996552|Capra_hircus	412
+Capra hircus	embl	embl|KC142121|Capra_hircus	379
+Capra hircus	embl	embl|AJ885199|Capra_hircus	711
+Capra hircus	embl	embl|AJ490504|Capra_hircus	398
+Capra hircus	embl	embl|AJ630113|Capra_hircus	397
+Capra hircus	embl	embl|HM623880|Capra_hircus	519
+Capra hircus	embl	embl|HQ996553|Capra_hircus	412
+Ovis aries	embl	embl|AY879380|Ovis_aries	1059
+Ovis aries	embl	embl|AY879430|Ovis_aries	1060
+Ovis aries	embl	embl|AY879461|Ovis_aries	1059
+Ovis aries	embl	embl|DQ852094|Ovis_aries	1059
+Ovis aries	embl	embl|DQ852108|Ovis_aries	1059
+Ovis aries	embl	embl|DQ852131|Ovis_aries	1059
+Ovis aries	embl	embl|DQ852145|Ovis_aries	1059
+Ovis aries	embl	embl|DQ852178|Ovis_aries	1059
+Ovis aries	embl	embl|DQ852203|Ovis_aries	1059
+Ovis aries	embl	embl|DQ852230|Ovis_aries	1059
+Ovis aries	embl	embl|DQ852231|Ovis_aries	1059
+Ovis aries	embl	embl|DQ852235|Ovis_aries	1059
+Ovis aries	embl	embl|DQ852245|Ovis_aries	1059
+Ovis aries	embl	embl|DQ852262|Ovis_aries	1059
+Ovis aries	embl	embl|EF056408|Ovis_aries	1060
+Ovis aries	embl	embl|EF056460|Ovis_aries	1059
+Ovis aries	embl	embl|GU350337|Ovis_aries	1059
+Bos taurus	embl	embl|AB098844|Bos_taurus	578
+Bos taurus	embl	embl|AB098885|Bos_taurus	483
+Bos taurus	embl	embl|AB099111|Bos_taurus	505
+Bos taurus	embl	embl|AB973288|Bos_taurus	911
+Bos taurus	embl	embl|AJ885201|Bos_taurus	712
+Bos taurus	embl	embl|AY337525|Bos_taurus	1608
+Bos taurus	embl	embl|AY337530|Bos_taurus	1604
+Bos taurus	embl	embl|KM224230|Bos_taurus	314
+Bos taurus	embl	embl|MH423715|Bos_taurus	422
+Bos taurus	embl	embl|PP194394|Bos_taurus	1072
+Bos taurus	embl	embl|PP194409|Bos_taurus	1072
+Bos taurus	embl	embl|PP194424|Bos_taurus	1043
+Bos taurus	embl	embl|PP194428|Bos_taurus	1068
+Bos taurus	embl	embl|PP194432|Bos_taurus	1072
+Bos taurus	embl	embl|KM224229|Bos_taurus	322
+Bos taurus	embl	embl|PP194397|Bos_taurus	1070
+Bos taurus	embl	embl|PP194398|Bos_taurus	1067
+Bos taurus	embl	embl|PP194422|Bos_taurus	1053
+Bos taurus	embl	embl|PP194431|Bos_taurus	1060
+Bos taurus	embl	embl|AB098857|Bos_taurus	594
+Bos taurus	bold	bold|ZSIWF004-18|Bos_taurus	422
+Bubalus bubalis	embl	embl|FJ828577|Bubalus_bubalis	365
+Bubalus bubalis	embl	embl|AJ846850|Bubalus_bubalis	713
+Bubalus bubalis	embl	embl|GU119953|Bubalus_bubalis	441
+Bubalus bubalis	embl	embl|JQ288741|Bubalus_bubalis	401
+Bubalus bubalis	embl	embl|AF231028|Bubalus_bubalis	972
+Bubalus bubalis	embl	embl|HM623876|Bubalus_bubalis	521
+Bubalus bubalis	embl	embl|AJ457159|Bubalus_bubalis	444
+Bubalus bubalis	embl	embl|DQ867005|Bubalus_bubalis	440
+Bubalus bubalis	embl	embl|HM623882|Bubalus_bubalis	521
+Bubalus bubalis	embl	embl|AY327817|Bubalus_bubalis	1683
+Bubalus bubalis	embl	embl|GU936495|Bubalus_bubalis	442
+Bubalus bubalis	embl	embl|AJ490502|Bubalus_bubalis	409
+Bubalus bubalis	bold	bold|ZSIWF059-21|Bubalus_bubalis	178
+Camelus dromedarius	embl	embl|AM936925|Camelus_dromedarius	448
+Camelus dromedarius	embl	embl|U13081|Camelus_dromedarius	386
+Equus asinus	embl	embl|KT829589|Equus_asinus	974
+Equus asinus	embl	embl|FM164411|Equus_asinus	409
+Equus asinus	embl	embl|KT829587|Equus_asinus	974
+Equus asinus	embl	embl|AF221593|Equus_asinus	384
+Equus asinus	embl	embl|FM164410|Equus_asinus	409
+Equus asinus	embl	embl|KT829593|Equus_asinus	974
+Canis lupus familiaris	embl	embl|EU256475|Canis_lupus_familiaris	1584
+Canis lupus familiaris	embl	embl|AB048589|Canis_lupus_familiaris	5712
+Canis lupus familiaris	embl	embl|EU851887|Canis_lupus_familiaris	426
+Canis lupus familiaris	embl	embl|KM224246|Canis_lupus_familiaris	303
+Canis lupus familiaris	embl	embl|MF623654|Canis_lupus_familiaris	188
+Canis lupus familiaris	embl	embl|EU256470|Canis_lupus_familiaris	1534
+Canis lupus familiaris	embl	embl|KM224243|Canis_lupus_familiaris	307
+Canis lupus familiaris	embl	embl|AB048585|Canis_lupus_familiaris	2375
+Canis lupus familiaris	embl	embl|AB048588|Canis_lupus_familiaris	4251
+Canis lupus familiaris	embl	embl|AB048590|Canis_lupus_familiaris	6120
+Canis lupus familiaris	embl	embl|EU178107|Canis_lupus_familiaris	1514
+Canis lupus familiaris	embl	embl|EU256471|Canis_lupus_familiaris	1504
+Canis lupus familiaris	embl	embl|MF802259|Canis_lupus_familiaris	144
+Canis lupus familiaris	embl	embl|KM224241|Canis_lupus_familiaris	337
+Canis lupus familiaris	embl	embl|LC422289|Canis_lupus_familiaris	169
+Canis lupus familiaris	embl	embl|EU256473|Canis_lupus_familiaris	1494
+Canis lupus familiaris	embl	embl|EU740412|Canis_lupus_familiaris	954
+Canis lupus familiaris	embl	embl|EU851886|Canis_lupus_familiaris	433
+Canis lupus familiaris	embl	embl|AB048586|Canis_lupus_familiaris	2650
+Canis lupus familiaris	embl	embl|KM224244|Canis_lupus_familiaris	294
+Gallus gallus	embl	embl|AJ721352|Gallus_gallus	733
+Gallus gallus	embl	embl|AJ723010|Gallus_gallus	20
+Gallus gallus	embl	embl|AJ725252|Gallus_gallus	424
+Gallus gallus	embl	embl|AJ727176|Gallus_gallus	433
+Gallus gallus	embl	embl|AJ727741|Gallus_gallus	697
+Gallus gallus	embl	embl|AJ727742|Gallus_gallus	746
+Gallus gallus	embl	embl|AJ729564|Gallus_gallus	713
+Gallus gallus	embl	embl|AJ730278|Gallus_gallus	557
+Gallus gallus	embl	embl|AJ731230|Gallus_gallus	690
+Gallus gallus	embl	embl|AJ732279|Gallus_gallus	646
+Gallus gallus	embl	embl|AJ732580|Gallus_gallus	720
+Gallus gallus	embl	embl|AJ732933|Gallus_gallus	727
+Gallus gallus	embl	embl|AJ734692|Gallus_gallus	406
+Gallus gallus	embl	embl|AJ735693|Gallus_gallus	626
+Gallus gallus	embl	embl|AJ740124|Gallus_gallus	418
+Gallus gallus	embl	embl|AJ742008|Gallus_gallus	679
+Gallus gallus	embl	embl|AJ743673|Gallus_gallus	606
+Gallus gallus	embl	embl|BM427239|Gallus_gallus	478
+Gallus gallus	embl	embl|EF362646|Gallus_gallus	647
+Gallus gallus	embl	embl|EF362679|Gallus_gallus	647
+Saara hardwickii	embl	embl|HM040904|Saara_hardwickii	173
+Varanus bengalensis	embl	embl|KU746364|Varanus_bengalensis	387
+Varanus bengalensis	embl	embl|AH005468|Varanus_bengalensis	745
+Varanus bengalensis	embl	embl|HM921154|Varanus_bengalensis	200
+Varanus bengalensis	embl	embl|MH157840|Varanus_bengalensis	364
+Varanus bengalensis	embl	embl|GU219858|Varanus_bengalensis	445
+Varanus bengalensis	embl	embl|JQ991603|Varanus_bengalensis	413
+Varanus bengalensis	embl	embl|KU746363|Varanus_bengalensis	390
+Varanus bengalensis	embl	embl|KU746365|Varanus_bengalensis	388
+Varanus bengalensis	embl	embl|EU621803|Varanus_bengalensis	389
+Varanus bengalensis	embl	embl|KU746362|Varanus_bengalensis	391
+Varanus griseus	embl	embl|KU746370|Varanus_griseus	388
+Varanus griseus	embl	embl|HM921153|Varanus_griseus	190
+Acanthodactylus cantoris	embl	embl|AF080344|Acanthodactylus_cantoris	310
+Acanthodactylus cantoris	embl	embl|KX296908|Acanthodactylus_cantoris	389
+Acanthodactylus cantoris	embl	embl|KJ567757|Acanthodactylus_cantoris	390
+Crossobamon orientalis	embl	embl|DQ852715|Crossobamon_orientalis	963
+Crossobamon orientalis	embl	embl|HM921159|Crossobamon_orientalis	195
+Cyrtopodion scabrum	embl	embl|KC735098|Cyrtopodion_scabrum	404
+Cyrtopodion scabrum	embl	embl|HM040923|Cyrtopodion_scabrum	191
+Cyrtopodion scabrum	embl	embl|HM040911|Cyrtopodion_scabrum	187
+Cyrtopodion scabrum	embl	embl|EU589172|Cyrtopodion_scabrum	390
+Hemidactylus flaviviridis	embl	embl|HM595689|Hemidactylus_flaviviridis	387
+Hemidactylus flaviviridis	embl	embl|KY366201|Hemidactylus_flaviviridis	432
+Hemidactylus flaviviridis	embl	embl|HM040924|Hemidactylus_flaviviridis	192
+Hemidactylus flaviviridis	embl	embl|JQ957049|Hemidactylus_flaviviridis	353
+Hemidactylus flaviviridis	embl	embl|KF057086|Hemidactylus_flaviviridis	434
+Hemidactylus flaviviridis	embl	embl|HM595690|Hemidactylus_flaviviridis	388
+Hemidactylus flaviviridis	embl	embl|JQ957119|Hemidactylus_flaviviridis	397
+Hemidactylus flaviviridis	embl	embl|KY366211|Hemidactylus_flaviviridis	292
+Hemidactylus flaviviridis	embl	embl|DQ120454|Hemidactylus_flaviviridis	376
+Hemidactylus flaviviridis	embl	embl|JQ957120|Hemidactylus_flaviviridis	395
+Hemidactylus flaviviridis	embl	embl|JQ957048|Hemidactylus_flaviviridis	353
+Hemidactylus flaviviridis	embl	embl|JQ957117|Hemidactylus_flaviviridis	369
+Hemidactylus flaviviridis	embl	embl|KY366202|Hemidactylus_flaviviridis	427
+Hemidactylus flaviviridis	embl	embl|DQ120455|Hemidactylus_flaviviridis	374
+Hemidactylus flaviviridis	embl	embl|JQ957118|Hemidactylus_flaviviridis	371
+Hemidactylus flaviviridis	embl	embl|HM595687|Hemidactylus_flaviviridis	387
+Hemidactylus flaviviridis	embl	embl|HM595688|Hemidactylus_flaviviridis	388
+Hemidactylus flaviviridis	embl	embl|HM595686|Hemidactylus_flaviviridis	386
+Hemidactylus flaviviridis	embl	embl|JQ957116|Hemidactylus_flaviviridis	371
+Hemidactylus flaviviridis	embl	embl|KF057087|Hemidactylus_flaviviridis	432
+Calotes versicolor	embl	embl|HM921156|Calotes_versicolor	164
+Calotes versicolor	embl	embl|HM040906|Calotes_versicolor	166
+Calotes versicolor	embl	embl|AB031964|Calotes_versicolor	351
+Echis carinatus	embl	embl|GQ359607|Echis_carinatus	372
+Echis carinatus	embl	embl|MG995773|Echis_carinatus	370
+Echis carinatus	embl	embl|GQ359604|Echis_carinatus	371
+Echis carinatus	embl	embl|GQ359603|Echis_carinatus	370
+Echis carinatus	embl	embl|GQ359608|Echis_carinatus	371
+Echis carinatus	embl	embl|GQ359605|Echis_carinatus	371
+Echis carinatus	embl	embl|MG995755|Echis_carinatus	363
+Echis carinatus	embl	embl|MG995775|Echis_carinatus	365
+Echis carinatus	embl	embl|GQ359601|Echis_carinatus	370
+Ardeotis	embl	embl|DQ674590|Ardeotis	1048
+Ardeotis	embl	embl|U76023|Ardeotis	871
+Pterocles	embl	embl|EU167073|Pterocles	969
+Pterocles	embl	embl|DQ674558|Pterocles	1050
+Pterocles	embl	embl|U83745|Pterocles	972
+Pterocles	embl	embl|DQ385267|Pterocles	980
+Francolinus	embl	embl|DQ832108|Francolinus	676
+Francolinus	embl	embl|FR691546|Francolinus	675
+Francolinus	embl	embl|FR691548|Francolinus	681
+Francolinus	embl	embl|JQ796700|Francolinus	352
+Francolinus	embl	embl|DQ832103|Francolinus	682
+Francolinus	embl	embl|FR691547|Francolinus	680
+Francolinus	embl	embl|KC785611|Francolinus	968
+Coturnix	embl	embl|JN695767|Coturnix	435
+Coturnix	embl	embl|MH423716|Coturnix	374
+Coturnix	embl	embl|AJ490509|Coturnix	395
+Coturnix	embl	embl|FN675551|Coturnix	716
+Coturnix	embl	embl|KF469290|Coturnix	434
+Coturnix	embl	embl|KP171704|Coturnix	411
+Coturnix	embl	embl|X57245|Coturnix	2814
+Coturnix	embl	embl|AF222574|Coturnix	974
+Coturnix	bold	bold|ZSIWF005-18|Coturnix	374
+Columba	embl	embl|AM902521|Columba	725
+Columba	embl	embl|EF373295|Columba	694
+Columba	embl	embl|KP211942|Columba	446
+Columba	embl	embl|AF173585|Columba	2665
+Columba	embl	embl|FN675581|Columba	726
+Columba	embl	embl|FR873680|Columba	102
+Columba	embl	embl|FN675580|Columba	726
+Columba	embl	embl|X87857|Columba	366
+Columba	embl	embl|FN675577|Columba	726
+Columba	embl	embl|AF483298|Columba	397
+Columba	embl	embl|FN675579|Columba	726
+Columba	embl	embl|FN675576|Columba	727
+Columba	embl	embl|GU230684|Columba	1461
+Columba	embl	embl|KP171702|Columba	369
+Columba	embl	embl|FN675575|Columba	724
+Columba	embl	embl|FN675606|Columba	679
+Streptopelia	embl	embl|LC902509|Streptopelia	248
+Streptopelia	embl	embl|LC104771|Streptopelia	179
+Streptopelia	embl	embl|MG604870|Streptopelia	393
+Streptopelia	embl	embl|LC902503|Streptopelia	255
+Streptopelia	embl	embl|EF373319|Streptopelia	698
+Streptopelia	embl	embl|MG604897|Streptopelia	393
+Corvus	embl	embl|LC902493|Corvus	312
+Corvus	embl	embl|LC902500|Corvus	200
+Corvus	embl	embl|U38352|Corvus	397
+Corvus	embl	embl|LC104778|Corvus	181
+Corvus	embl	embl|LC902495|Corvus	202
+Corvus	embl	embl|AB042345|Corvus	397
+Corvus	embl	embl|AF386463|Corvus	841
+Cursorius	embl	embl|DQ385277|Cursorius	735
+Vanellus	embl	embl|EF373115|Vanellus	542
+Vanellus	embl	embl|AY447955|Vanellus	315
+Vanellus	embl	embl|U77164|Vanellus	392
+Vanellus	embl	embl|DQ674565|Vanellus	1047
+Grus	embl	embl|LC104777|Grus	180
+Grus	embl	embl|DQ485807|Grus	1044
+Grus	embl	embl|DQ485803|Grus	1045
+Grus	embl	embl|DQ485809|Grus	1043
+Grus	embl	embl|DQ485810|Grus	1044
+Grus	embl	embl|DQ485811|Grus	1042
+Grus	embl	embl|AB017618|Grus	1535
+Grus	embl	embl|AY447954|Grus	314
+Grus	embl	embl|DQ485808|Grus	1045
+Anas	embl	embl|AF173480|Anas	394
+Anas	embl	embl|HM063476|Anas	1273
+Anas	embl	embl|AF173685|Anas	393
+Anas	embl	embl|AF173687|Anas	394
+Anas	embl	embl|AY164525|Anas	986
+Anas	embl	embl|HM063538|Anas	1029
+Anas	embl	embl|HM063477|Anas	1269
+Anas	embl	embl|HM063478|Anas	1271
+Anas	embl	embl|KF469287|Anas	438
+Anas	embl	embl|L22478|Anas	538
+Anas	embl	embl|DQ831209|Anas	137
+Anas	embl	embl|GU799592|Anas	231
+Anas	embl	embl|HM063539|Anas	1028
+Anas	embl	embl|JN695762|Anas	439
+Anas	embl	embl|FN675616|Anas	689
+Anas	embl	embl|HM063540|Anas	1029
+Anas	embl	embl|U59666|Anas	982
+Anas	embl	embl|AJ490507|Anas	399
+Tadorna	embl	embl|AY164521|Tadorna	991
+Tadorna	embl	embl|HM063544|Tadorna	1035
+Tadorna	embl	embl|AF173707|Tadorna	395
+Tadorna	embl	embl|AF173706|Tadorna	395
+Gyps	embl	embl|U83718|Gyps	962
+Neophron	embl	embl|L33380|Neophron	363
+Neophron	embl	embl|AF173581|Neophron	2662
+Aquila	embl	embl|GU390886|Aquila	422
+Aquila	embl	embl|FJ627048|Aquila	3825
+Aquila	embl	embl|AB219549|Aquila	938
+Buteo	embl	embl|GQ264615|Buteo	972
+Buteo	embl	embl|GQ264629|Buteo	2633
+Buteo	embl	embl|GQ264639|Buteo	972
+Buteo	embl	embl|U83720|Buteo	1017
+Buteo	embl	embl|EF027298|Buteo	146
+Buteo	embl	embl|GQ264621|Buteo	2637
+Buteo	embl	embl|GQ264602|Buteo	2637
+Buteo	embl	embl|GQ264623|Buteo	2634
+Buteo	embl	embl|GQ264620|Buteo	971
+Buteo	embl	embl|GQ264607|Buteo	2636
+Buteo	embl	embl|AF202185|Buteo	1998
+Buteo	embl	embl|GQ264613|Buteo	2637
+Buteo	embl	embl|GQ264618|Buteo	2638
+Buteo	embl	embl|GQ264646|Buteo	2638
+Buteo	embl	embl|GQ264624|Buteo	2634
+Buteo	embl	embl|GQ264608|Buteo	2638
+Buteo	embl	embl|GQ264616|Buteo	972
+Buteo	embl	embl|GQ264632|Buteo	2636
+Falco	embl	embl|OR392678|Falco	225
+Falco	embl	embl|AB219558|Falco	947
+Falco	embl	embl|GU390891|Falco	421
+Falco	embl	embl|AB219557|Falco	947
+Falco	embl	embl|GU390890|Falco	420
+Falco	embl	embl|OR392674|Falco	225
+Falco	embl	embl|AY447960|Falco	314
+Falco	embl	embl|GU390892|Falco	422
+Falco	embl	embl|KY990145|Falco	559
+Falco	embl	embl|EF027305|Falco	148
+Falco	embl	embl|LC104774|Falco	183
+Falco	embl	embl|AB219556|Falco	947
+Athene	embl	embl|AF231330|Athene	402
+Bubulcus	embl	embl|DQ485800|Bubulcus	1044
+Bubulcus	embl	embl|AF407144|Bubulcus	972
+Passer	embl	embl|KF469294|Passer	443
+Passer	embl	embl|LC104779|Passer	182
+Passer	embl	embl|AF407085|Passer	1014
+Passer	embl	embl|AB042360|Passer	398
+Passer	embl	embl|EF027316|Passer	147
+Passer	embl	embl|HM159164|Passer	912
+Passer	embl	embl|AF447245|Passer	863
+Pavo	embl	embl|KC749462|Pavo	979
+Pavo	embl	embl|HM362437|Pavo	262
+Pavo	embl	embl|JQ796703|Pavo	353
+Pavo	embl	embl|AY722396|Pavo	446
+Pavo	embl	embl|AY952766|Pavo	978
+Syrmaticus	embl	embl|KC749473|Syrmaticus	967
+Syrmaticus	embl	embl|KC778978|Syrmaticus	945
+Syrmaticus	embl	embl|DQ832101|Syrmaticus	676
+Syrmaticus	embl	embl|DQ832100|Syrmaticus	682
+Syrmaticus	embl	embl|DQ832099|Syrmaticus	685
+Syrmaticus	embl	embl|KC778977|Syrmaticus	958
+Syrmaticus	embl	embl|LC940363|Syrmaticus	177
+Syrmaticus	embl	embl|LC940362|Syrmaticus	966
+Syrmaticus	embl	embl|KC749472|Syrmaticus	970
+Anthus	embl	embl|AY259389|Anthus	1156
+Lanius	embl	embl|S82910|Lanius	557
+Lanius	embl	embl|U86142|Lanius	974
+Lanius	embl	embl|AF376940|Lanius	396
+Lanius	embl	embl|AF407103|Lanius	1009
+Lanius	embl	embl|EU167054|Lanius	972
+Lanius	embl	embl|AB042348|Lanius	395
+Merops	embl	embl|U89224|Merops	926
+Merops	embl	embl|EU167057|Merops	968
+Upupa	embl	embl|U89213|Upupa	924
+Upupa	embl	embl|KF469293|Upupa	436
+Upupa	embl	embl|KF781327|Upupa	434
+Upupa	embl	embl|AF173597|Upupa	2646
